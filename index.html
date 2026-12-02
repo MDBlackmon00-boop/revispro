@@ -27,7 +27,7 @@
   <title>Revis Pro LLC · Missed-call text-back</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,300..900&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,560;0,9..144,650;1,9..144,560&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="home.css">
 </head>
@@ -52,253 +52,245 @@
 
   <main>
     <section class="hero" id="top">
-      <div class="in">
-        <div class="hero-top">
-          <h1>
-            <span>Never lose a job</span>
-            <span>to a missed call.</span>
-          </h1>
-          <div class="hero-actions">
-            <p class="lede">When a call goes unanswered, that caller gets one text in seconds. After the job, one request for an honest Google review. For Phoenix-area HVAC, plumbing, electrical, roofing, cleaning, and landscaping.</p>
-            <div class="cta-row">
-              <a class="btn btn-primary" href="https://revispro.whop.site/invite" target="_blank" rel="noopener">Get set up</a>
-              <a class="btn btn-ghost" href="#how">See how it works</a>
-            </div>
+      <div class="in hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">Phoenix area · 4:12 pm · July</p>
+          <h1>The AC is down. <em>You’re still on the roof.</em></h1>
+          <p class="lede">A homeowner calls while the crew is on a shingle roof, under a sink, or already clocked out. If that call lands on voicemail, they may try the next company on Google.</p>
+          <p class="lede">Revis Pro sends that caller one text, in seconds. You get the alert on your cell and your email, and you answer from your own phone. After the job, one review request. Nothing else sends on its own.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://revispro.whop.site/invite" target="_blank" rel="noopener">Get set up</a>
+            <a class="btn btn-ghost" href="#how">See how it works</a>
           </div>
+          <p class="hero-meta">HVAC · Plumbing · Electrical · Roofing · Cleaning · Landscaping</p>
+          <p class="hero-meta">$297 a month · $199 setup · no trial</p>
         </div>
 
-        <figure class="hero-board">
-          <div class="board-frame">
-            <div class="board-top">
-              <strong>Sample text</strong>
-              <span>One message, sent right away</span>
-              <span class="chip">Sample wording</span>
-            </div>
-            <div class="msg-body">
-              <blockquote>
-                <p>Hi, this is [Your Business]. Sorry we missed your call! What can we help with? Reply here and we will text you back soon. Reply STOP to opt out.</p>
-              </blockquote>
+        <figure class="phone">
+          <div class="phone-frame">
+            <div class="island" aria-hidden="true"></div>
+            <div class="screen">
+              <div class="status" aria-hidden="true"><span>4:12</span><span class="sig"><i></i><i></i><i></i></span></div>
+              <p class="screen-label">Sample · not a client</p>
+              <div class="slip alert-note" style="--d:0">
+                <b>Owner alert</b>
+                <p>Missed call from (480) 555-0142 at Jul 14, 4:12 PM. We texted them. Their reply will be sent to you here. - Revis Pro</p>
+              </div>
+              <p class="when slip" style="--d:1">Missed call · one text</p>
+              <div class="bubble out slip" style="--d:2">
+                <p>Hi, this is Palo Verde Cooling. Sorry we missed your call! What heating or cooling issue can we help with? Reply here and we will text you back soon. If this is an emergency, call 911. Reply STOP to opt out.</p>
+              </div>
+              <div class="bubble in slip" style="--d:3">
+                <p>AC isn’t cooling.</p>
+                <span>Sample reply</span>
+              </div>
+              <p class="when slip" style="--d:4">You answer that from your own phone. No follow-up text is sent.</p>
+              <p class="when slip" style="--d:5">After the job · one review request</p>
+              <div class="bubble out slip" style="--d:6">
+                <p>Hi Sam, thanks for choosing Palo Verde Cooling! If you have a minute, an honest Google review helps neighbors find us: [your Google review link] Reply STOP to opt out.</p>
+              </div>
             </div>
           </div>
-          <figcaption>Sample wording, not a message to a real customer. Trade, hours, and an optional booking link can change the sentence.</figcaption>
+          <figcaption>Palo Verde Cooling is a made-up Phoenix HVAC shop. (480) 555-0142 and Sam are sample details, not a customer. The text-back is the HVAC wording with no booking link on file.</figcaption>
         </figure>
       </div>
     </section>
 
-    <section class="band" id="problem" aria-label="The missed-call gap">
+    <section class="hour" aria-label="The hour a call is missed">
       <div class="in">
-        <h2>You can’t answer every call.</h2>
-        <ul class="band-grid">
-          <li>
-            <span class="k">On a job</span>
-            <strong>Roof, sink, or another customer</strong>
-            <span class="v">The phone still rings</span>
-          </li>
-          <li>
-            <span class="k">Voicemail</span>
-            <strong>They may move on</strong>
-            <span class="v">To the next company on Google</span>
-          </li>
-          <li>
-            <span class="k">Your main number</span>
-            <strong>Stays the same</strong>
-            <span class="v">Missed calls go to Revis Pro</span>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="block" id="how" aria-label="How it works">
-      <div class="in">
-        <h2>How it works.</h2>
-        <p class="lede">Two things happen. A missed call gets one text back. A finished job can get one review request. Nothing else sends on its own.</p>
-        <ol class="step-list">
-          <li>
-            <span class="k">1 · Missed call</span>
-            <h3>You miss a call.</h3>
-            <p>Unanswered calls go to your Revis Pro number. Your main number stays the same. This only runs when the call is not answered.</p>
-          </li>
-          <li>
-            <span class="k">2 · One text</span>
-            <h3>They get a text in seconds.</h3>
-            <p>One message, only to the person who just called. It names the business, asks how you can help, and says Reply STOP to opt out. The same number does not get a second text-back within 24 hours. If they do not reply, no follow-up text is sent.</p>
-          </li>
-          <li>
-            <span class="k">3 · Your phone</span>
-            <h3>You get the reply.</h3>
-            <p>The reply goes to your cell and email. You answer from your own phone. Nothing sends automatically after that. No bot chats with your customers.</p>
-          </li>
-          <li>
-            <span class="k">4 · After the job</span>
-            <h3>One review request.</h3>
-            <p>You or your tech triggers one text with your Google review link. The same honest request goes to every customer. Nothing is offered in exchange. It goes only to customers who agreed to be texted about their service.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="block block-alt" id="samples" aria-label="Sample messages">
-      <div class="in">
-        <h2>The texts, as samples.</h2>
-        <p class="lede">Wording is set for your trade. Open hours, after hours, and an optional booking link each have a version. Each version is still one text. Emergency trades add a line to call 911.</p>
-        <div class="sample-grid">
-          <figure class="hero-board">
-            <div class="board-frame">
-              <div class="board-top">
-                <strong>Text-back</strong>
-                <span class="chip">Sample</span>
-              </div>
-              <div class="msg-body">
-                <blockquote>
-                  <p>Hi, this is [Your Business]. Sorry we missed your call! What can we help with? Reply here and we will text you back soon. Reply STOP to opt out.</p>
-                </blockquote>
-              </div>
-            </div>
-            <p class="sample-note">If the business is closed, this one text says when you will reply. A booking link is included only if one is on file, and only as a way to answer the request.</p>
-          </figure>
-          <figure class="hero-board">
-            <div class="board-frame">
-              <div class="board-top">
-                <strong>Review request</strong>
-                <span class="chip">Sample</span>
-              </div>
-              <div class="msg-body">
-                <blockquote>
-                  <p>Hi [first name], thanks for choosing [Your Business]! If you have a minute, an honest Google review helps neighbors find us: [your Google review link] Reply STOP to opt out.</p>
-                </blockquote>
-              </div>
-            </div>
-            <p class="sample-note">Once per customer per 180 days, between 9am and 7pm in your local time, only after the job is done and the customer agreed to texts about the service.</p>
-          </figure>
+        <div class="hour-grid">
+          <div>
+            <p class="kicker kicker-light">The hour</p>
+            <h2>One afternoon. Three places you can’t pick up.</h2>
+          </div>
+          <article>
+            <p class="time">4:12 pm</p>
+            <h3>On the roof</h3>
+            <p>July sun, a crew on shingles, the office line ringing in a truck. The call is missed. Your main number stays the same. Unanswered calls go to your Revis Pro number.</p>
+          </article>
+          <article>
+            <p class="time">After close</p>
+            <h3>Shop’s dark</h3>
+            <p>The one text says you’re closed and when you’ll reply. It is still one message. A second call from the same number inside 24 hours does not send another text-back.</p>
+          </article>
+          <article>
+            <p class="time">Under a sink</p>
+            <h3>Hands full</h3>
+            <p>Plumbing, electrical, roofing, cleaning, landscaping: same pattern. One reply to the person who just called. You text them back from your own phone.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="split" id="included" aria-label="What we handle">
-      <div class="in split-grid">
+    <section class="how" id="how" aria-label="How it works">
+      <div class="in how-grid">
         <div>
-          <h2>What we handle.</h2>
-          <p class="lede">The number, the carrier registration, the wording for your trade, the testing, and a weekly summary email.</p>
-          <ul class="plain-list">
-            <li>Missed-call text-back</li>
-            <li>One post-job review request</li>
-            <li>Carrier paperwork before the number can text</li>
-            <li>Wording for HVAC, plumbing, electrical, roofing, cleaning, or landscaping</li>
+          <p class="kicker">Dispatch</p>
+          <h2>What actually goes out.</h2>
+          <ol class="rail">
+            <li>
+              <span class="step-no">01</span>
+              <div>
+                <h3>You miss a call.</h3>
+                <p>This only runs when nobody answers. The caller reaches your Revis Pro number. The number customers already dial does not change.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-no">02</span>
+              <div>
+                <h3>They get one text, in seconds.</h3>
+                <p>It names the business, asks what they need, and ends with Reply STOP to opt out. Wording is set for the trade. Emergency trades add a line to call 911. A booking link is included only if one is on file, and only as a way to answer the request. No coupons, discounts, or sales language.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-no">03</span>
+              <div>
+                <h3>You get the alert.</h3>
+                <p>The missed-call notice, and any reply, go to your cell and email. You answer from your own phone. Nothing starts an automated conversation after that.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-no">04</span>
+              <div>
+                <h3>After the job, one review text.</h3>
+                <p>You or your tech triggers it. Same honest request for every customer. Nothing offered in return. Only people who agreed to be texted about the service. Once per customer per 180 days, between 9am and 7pm in your local time.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+        <aside class="limits">
+          <h3>On the ticket</h3>
+          <ul>
+            <li>The texting number</li>
+            <li>Carrier registration</li>
+            <li>Wording for your trade</li>
             <li>Testing before it goes live</li>
             <li>A weekly summary email</li>
             <li>STOP, and a record of the opt-out</li>
           </ul>
-        </div>
-        <aside class="held-card">
-          <h3>Built to follow the rules</h3>
-          <ul class="held-list">
-            <li>One reply to the person who called you. No promotions in the text-back.</li>
-            <li>No automated follow-up if they do not reply.</li>
-            <li>STOP works. That business does not text them again unless they opt back in.</li>
-            <li>Review requests go only to customers who agreed to be texted. The same request for every customer. Nothing offered in return.</li>
-            <li>We do not text an old customer list. Mass texting is a different service.</li>
+          <h3>Not on the ticket</h3>
+          <ul>
+            <li>A follow-up text if they don’t reply</li>
+            <li>A promo, coupon, or discount</li>
+            <li>A blast to an old customer list</li>
+            <li>A gift for leaving a review</li>
+            <li>A promise of more jobs</li>
           </ul>
-          <p class="held-note">This is not legal advice. The <a href="sms-terms.html">SMS Terms</a> have the program rules.</p>
+          <p>This is not legal advice. The <a href="sms-terms.html">SMS Terms</a> are the program rules.</p>
         </aside>
       </div>
     </section>
 
-    <section class="plans" id="pricing" aria-label="Pricing">
-      <div class="in">
-        <div class="plans-head">
-          <h2>One monthly price.</h2>
-          <p>$297 a month, plus a $199 one-time setup. Month-to-month. Cancel with 30 days’ notice.</p>
+    <section class="pricing" id="pricing" aria-label="Pricing">
+      <div class="in price-grid">
+        <div class="price-lead">
+          <p class="kicker">The decision</p>
+          <h2>One monthly price for the missed call and the review text.</h2>
+          <p>Month-to-month. Cancel with 30 days’ notice. That is subject to the final signed agreement. Carriers have to approve business texting before any message goes out. That can take from a few days to a few weeks. We file the paperwork. There is no free trial.</p>
+          <p class="price-links">Read <a href="billing.html">billing</a>, <a href="terms.html">terms</a>, and <a href="sms-terms.html">SMS terms</a>.</p>
         </div>
-        <div class="plan-grid one">
-          <article class="plan plan-mid">
-            <div>
-              <h3>Missed-call text-back</h3>
-              <p class="tl">One post-job review request included</p>
-            </div>
-            <p class="price"><span class="amt">$297</span><span class="per">per month</span></p>
-            <p class="tl">+ $199 one-time setup</p>
-            <a class="btn btn-inverse" href="https://revispro.whop.site/invite" target="_blank" rel="noopener">Get set up</a>
-          </article>
-        </div>
-        <p class="fine">Terms are subject to the final signed agreement. Business texting must be approved by the carriers before it goes live. That can take from a few days to a few weeks, and we handle the paperwork. There is no free trial. See <a href="billing.html">billing</a>, <a href="terms.html">terms</a>, and <a href="sms-terms.html">SMS terms</a>.</p>
+        <article class="ticket">
+          <header class="ticket-top">
+            <span>Service ticket</span>
+            <span>Phoenix trades</span>
+          </header>
+          <h3>Missed-call text-back</h3>
+          <p class="ticket-sub">Owner alert included. One post-job review request included.</p>
+          <p class="price"><span class="amt">$297</span><span class="per">per month</span></p>
+          <p class="setup"><span>Setup</span><b>$199 once</b></p>
+          <ul class="ticket-lines">
+            <li>One text when a call is missed</li>
+            <li>Alert to your cell and email</li>
+            <li>One review request after the job</li>
+            <li>Number, registration, wording, testing</li>
+            <li>Weekly summary email</li>
+          </ul>
+          <a class="btn btn-primary" href="https://revispro.whop.site/invite" target="_blank" rel="noopener">Get set up</a>
+          <p class="ticket-fine">Same number does not get a second text-back within 24 hours. No automated follow-up if they don’t reply.</p>
+        </article>
       </div>
     </section>
 
-    <section class="split" id="example" aria-label="Example math">
-      <div class="in split-grid">
-        <div>
-          <h2>What the math could look like.</h2>
-          <p class="legal-disclaimer"><strong>Example only.</strong> These are assumptions, not results and not a promise.</p>
-          <dl class="ledger">
-            <div><dt>Calls you miss in a month</dt><dd>20</dd></div>
-            <div><dt>Share that reply and book</dt><dd>25%</dd></div>
-            <div><dt>Jobs recovered</dt><dd>5</dd></div>
-            <div><dt>Average job value</dt><dd>$350</dd></div>
-            <div><dt>Revenue recovered per month</dt><dd>$1,750</dd></div>
-            <div><dt>Revis Pro</dt><dd>$297</dd></div>
-          </dl>
+    <section class="sheet" id="example" aria-label="Example math">
+      <div class="in">
+        <div class="sheet-head">
+          <div>
+            <p class="kicker">Worksheet</p>
+            <h2>What the math could look like.</h2>
+          </div>
+          <p class="stamp">Example only</p>
         </div>
-        <aside class="held-card">
-          <h3>Assumptions, not results</h3>
-          <p>Formula: missed calls × share that book × average job value. 20 × 25% × $350 = $1,750 in this example.</p>
-          <p>If you miss fewer calls, or fewer people reply, the result is smaller. Swap in your own missed calls, reply rate, and average job. We can’t predict how many will reply or book.</p>
-        </aside>
+        <p class="sheet-warn">These are assumptions, not results and not a promise. Swap in your own missed calls, reply rate, and average job.</p>
+        <dl class="ledger">
+          <div><dt>Calls you miss in a month</dt><dd>20</dd></div>
+          <div><dt>Share that reply and book</dt><dd>25%</dd></div>
+          <div><dt>Jobs in this example</dt><dd>5</dd></div>
+          <div><dt>Average job value</dt><dd>$350</dd></div>
+          <div><dt>Revenue in this example</dt><dd>$1,750</dd></div>
+          <div><dt>Revis Pro</dt><dd>$297</dd></div>
+        </dl>
+        <p class="formula">Formula: missed calls × share that book × average job value. 20 × 25% × $350 = $1,750 here. If you miss fewer calls, or fewer people reply, the result is smaller. We can’t predict how many will reply or book.</p>
       </div>
     </section>
 
-    <section class="block block-alt" id="questions" aria-label="Questions">
+    <section class="questions" id="questions" aria-label="Questions">
       <div class="in">
-        <h2>Questions.</h2>
-        <div class="faq-list">
-          <details>
-            <summary>Does my phone number change?</summary>
-            <p>No. Unanswered calls go to your Revis Pro number. Your main number stays the same.</p>
-          </details>
-          <details>
-            <summary>What gets sent, and what does not?</summary>
-            <p>One text, right away, only to the person who just called. If they do not reply, nothing else is sent. A second missed call from the same number inside 24 hours does not send another text-back. After hours, that one text says you are closed and when you will reply. Messages are informational: no coupons, discounts, or sales language.</p>
-          </details>
-          <details>
-            <summary>Who answers if they text back?</summary>
-            <p>You do, from your own phone. The reply is also sent to your cell and email. Nothing starts an automated sales conversation.</p>
-          </details>
-          <details>
-            <summary>I already answer my phone.</summary>
-            <p>This only triggers on calls you miss.</p>
-          </details>
-          <details>
-            <summary>Can you text my old customer list?</summary>
-            <p>No. We only reply to people who contact you, and we ask for a review after a finished job. Mass texting is a different service with different rules.</p>
-          </details>
-          <details>
-            <summary>How do review requests work?</summary>
-            <p>After the job, you or your tech triggers one text with your Google review link. Same wording for every customer. Nothing offered in return. Only customers who agreed to be texted about their service. Once per customer per 180 days, between 9am and 7pm local time. We can’t guarantee reviews.</p>
-          </details>
-          <details>
-            <summary>Can you guarantee more jobs?</summary>
-            <p>No. We can show you how it works and what it costs. We can’t promise how many people will reply or book.</p>
-          </details>
-          <details>
-            <summary>Is texting customers legal?</summary>
-            <p>The program is built around carrier and federal texting rules: one reply to the person who called, a clear opt-out, and no promotions in the text-back. This is not legal advice. Read the <a href="sms-terms.html">SMS Terms</a> for the exact program rules, or email <a href="mailto:contact@revispro.com">contact@revispro.com</a>.</p>
-          </details>
-          <details>
-            <summary>When does it go live?</summary>
-            <p>The carriers have to approve business texting first. That can take from a few days to a few weeks, and it is not something we control. We handle the paperwork. Sooner paperwork means a sooner start, not a guaranteed date.</p>
-          </details>
-          <details>
-            <summary>How do I cancel?</summary>
-            <p>Month-to-month, with 30 days’ notice. That is subject to the final signed agreement. Billing details are on the <a href="billing.html">billing page</a>.</p>
-          </details>
+        <div class="q-head">
+          <p class="kicker">Straight answers</p>
+          <h2>Questions from the truck.</h2>
+        </div>
+        <div class="faq">
+          <div>
+            <h3>Does my number change?</h3>
+            <p>No. Unanswered calls go to your Revis Pro number. The number on the truck and the Google listing stays yours.</p>
+          </div>
+          <div>
+            <h3>What gets sent?</h3>
+            <p>One text, right away, only to the person who just called. If they don’t reply, nothing else is sent. After hours, that one text says when you will reply.</p>
+          </div>
+          <div>
+            <h3>Who answers the reply?</h3>
+            <p>You do, from your own phone. The reply is also sent to your cell and email. No bot keeps the thread going.</p>
+          </div>
+          <div>
+            <h3>I already answer my phone.</h3>
+            <p>This only triggers on calls you miss. A roof, a crawlspace, or a closed shop is enough.</p>
+          </div>
+          <div>
+            <h3>Can you text my old customers?</h3>
+            <p>No. We reply to people who contact you, and we ask for a review after a finished job. Mass texting is a different service.</p>
+          </div>
+          <div>
+            <h3>How do reviews work?</h3>
+            <p>You or your tech triggers one text with your Google review link. Same wording for every customer. Nothing in exchange. Only customers who agreed to texts about the service.</p>
+          </div>
+          <div>
+            <h3>Can you guarantee jobs?</h3>
+            <p>No. We can show the texts and the price. We can’t promise how many people will reply or book.</p>
+          </div>
+          <div>
+            <h3>Is this legal advice?</h3>
+            <p>No. The program is built as one reply to the person who called, with a clear opt-out and no promotion in the text-back. Read the <a href="sms-terms.html">SMS Terms</a> or email <a href="mailto:contact@revispro.com">contact@revispro.com</a>.</p>
+          </div>
+          <div>
+            <h3>When does it go live?</h3>
+            <p>After the carriers approve business texting. A few days to a few weeks. We don’t set that clock. We do the paperwork.</p>
+          </div>
+          <div>
+            <h3>How do I cancel?</h3>
+            <p>Month-to-month, with 30 days’ notice, subject to the signed agreement. Details are on the <a href="billing.html">billing page</a>.</p>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="close" id="contact" aria-label="Contact">
-      <div class="in close-row">
+      <div class="in close-grid">
         <div>
+          <p class="kicker">Next</p>
           <h2>Book a 15-minute demo.</h2>
-          <p>Email <a href="mailto:contact@revispro.com">contact@revispro.com</a> or call <a href="tel:+14804209445">(480) 420-9445</a>. Bring your business name and your trade. We will walk through the texts a caller would get. We can’t promise how many people will reply.</p>
+          <p>Bring the business name and the trade. We’ll walk through the texts a caller would get. We can’t promise how many people will reply.</p>
+          <a class="big-phone" href="tel:+14804209445">(480) 420-9445</a>
         </div>
         <div class="close-actions">
           <a class="btn btn-primary" href="https://revispro.whop.site/invite" target="_blank" rel="noopener">Get set up</a>
