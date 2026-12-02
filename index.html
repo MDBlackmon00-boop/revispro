@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="When a Phoenix-area home-service business misses a call, the caller gets one text back in seconds. After the job, one request for an honest Google review. $496 due today ($199 setup + first month), then $297 a month.">
-  <meta name="theme-color" content="#FFFFFF">
+  <meta name="theme-color" content="#1C1410">
   <link rel="canonical" href="https://revispro.com/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.png" type="image/png" sizes="32x32">
@@ -25,6 +25,7 @@
   <meta name="twitter:title" content="Revis Pro LLC · Missed-call text-back">
   <meta name="twitter:description" content="One text back when a call is missed, and one post-job request for an honest Google review. $496 due today ($199 setup + first month), then $297 a month.">
   <title>Revis Pro LLC · Missed-call text-back</title>
+  <script>document.documentElement.classList.add(matchMedia("(prefers-reduced-motion: reduce)").matches ? "reduce" : "motion");</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,560;0,9..144,650;1,9..144,560&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -52,12 +53,13 @@
 
   <main>
     <section class="hero" id="top">
+      <div class="hero-depth" id="hero-depth" aria-hidden="true"></div>
       <div class="in hero-grid">
         <div class="hero-copy">
           <p class="kicker">Phoenix area · 4:12 pm · July</p>
-          <h1>The AC is down. <em>You’re still on the roof.</em></h1>
-          <p class="lede">A homeowner calls while the crew is on a shingle roof, under a sink, or already clocked out. If that call lands on voicemail, they may try the next company on Google.</p>
-          <p class="lede">Revis Pro sends that caller one text, in seconds. You get the alert on your cell and your email, and you answer from your own phone. After the job, one review request. Nothing else sends on its own.</p>
+          <h1><span>Missed call?</span> <em>Still your job to win.</em></h1>
+          <p class="lede">A caller who gets voicemail may try the next company on Google. One text goes back in seconds, while the crew is on a roof, under a sink, or already closed.</p>
+          <p class="lede">That text is the chance to answer from your own phone. You get the alert on your cell and email. After the job, one review request. Nothing else sends on its own.</p>
           <div class="cta-row">
             <a class="btn btn-primary" href="https://whop.com/checkout/plan_KRGWlGrntpjrY" target="_blank" rel="noopener">Get set up</a>
             <a class="btn btn-ghost" href="#how">See how it works</a>
@@ -67,36 +69,45 @@
         </div>
 
         <figure class="phone">
-          <div class="phone-frame">
-            <div class="island" aria-hidden="true"></div>
-            <div class="screen">
-              <div class="status" aria-hidden="true"><span>4:12</span><span class="sig"><i></i><i></i><i></i></span></div>
-              <p class="screen-label">Sample · not a client</p>
-              <div class="slip alert-note" style="--d:0">
-                <b>Owner alert</b>
-                <p>Missed call from (480) 555-0142 at Jul 14, 4:12 PM. We texted them. Their reply will be sent to you here. - Revis Pro</p>
-              </div>
-              <p class="when slip" style="--d:1">Missed call · one text</p>
-              <div class="bubble out slip" style="--d:2">
-                <p>Hi, this is Palo Verde Cooling. Sorry we missed your call! What heating or cooling issue can we help with? Reply here and we will text you back soon. If this is an emergency, call 911. Reply STOP to opt out.</p>
-              </div>
-              <div class="bubble in slip" style="--d:3">
-                <p>AC isn’t cooling.</p>
-                <span>Sample reply</span>
-              </div>
-              <p class="when slip" style="--d:4">You answer that from your own phone. No follow-up text is sent.</p>
-              <p class="when slip" style="--d:5">After the job · one review request</p>
-              <div class="bubble out slip" style="--d:6">
-                <p>Hi Sam, thanks for choosing Palo Verde Cooling! If you have a minute, an honest Google review helps neighbors find us: [your Google review link] Reply STOP to opt out.</p>
+          <div class="phone-shift" id="phone-shift">
+            <div class="phone-frame">
+              <div class="island" aria-hidden="true"></div>
+              <div class="screen" id="phone-screen" data-beat="call">
+                <div class="status" aria-hidden="true"><span>4:12</span><span class="sig"><i></i><i></i><i></i></span></div>
+                <p class="screen-label">Sample · not a client</p>
+                <div class="stage-stack">
+                  <div class="stage stage-call">
+                    <p class="call-kicker">Incoming call</p>
+                    <p class="call-num">(480) 555-0142</p>
+                    <p class="call-sub">Palo Verde Cooling</p>
+                  </div>
+                  <div class="stage stage-thread">
+                    <p class="missed-flag">Missed call</p>
+                    <p class="send-label"><span class="sending">Sending text…</span><span class="sent">Text sent</span></p>
+                    <div class="alert-slot">
+                      <div class="alert-note msg-alert">
+                        <b>Owner alert</b>
+                        <p>Missed call from (480) 555-0142 at Jul 14, 4:12 PM. We texted them. Their reply will be sent to you here. - Revis Pro</p>
+                      </div>
+                    </div>
+                    <div class="bubble out msg-text">
+                      <p>Hi, this is Palo Verde Cooling. Sorry we missed your call! What heating or cooling issue can we help with? Reply here and we will text you back soon. If this is an emergency, call 911. Reply STOP to opt out.</p>
+                    </div>
+                    <div class="bubble in msg-reply">
+                      <p>AC isn’t cooling.</p>
+                      <span>Sample reply</span>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
-          <figcaption>Palo Verde Cooling is a made-up Phoenix HVAC shop. (480) 555-0142 and Sam are sample details, not a customer. The text-back is the HVAC wording with no booking link on file.</figcaption>
+          <figcaption>Palo Verde Cooling is a made-up Phoenix HVAC shop. (480) 555-0142 is not a customer. The text-back is the HVAC wording with no booking link on file. After the job, one review request goes out. Nothing else sends.</figcaption>
         </figure>
       </div>
     </section>
 
-    <section class="hour" aria-label="The hour a call is missed">
+    <section class="hour reveal" aria-label="The hour a call is missed">
       <div class="in">
         <div class="hour-grid">
           <div>
@@ -122,7 +133,7 @@
       </div>
     </section>
 
-    <section class="how" id="how" aria-label="How it works">
+    <section class="how reveal" id="how" aria-label="How it works">
       <div class="in how-grid">
         <div>
           <p class="kicker">Dispatch</p>
@@ -181,7 +192,7 @@
       </div>
     </section>
 
-    <section class="pricing" id="pricing" aria-label="Pricing">
+    <section class="pricing reveal" id="pricing" aria-label="Pricing">
       <div class="in price-grid">
         <div class="price-lead">
           <p class="kicker">The decision</p>
@@ -211,7 +222,7 @@
       </div>
     </section>
 
-    <section class="sheet" id="example" aria-label="Example math">
+    <section class="sheet reveal" id="example" aria-label="Example math">
       <div class="in">
         <div class="sheet-head">
           <div>
@@ -233,7 +244,7 @@
       </div>
     </section>
 
-    <section class="questions" id="questions" aria-label="Questions">
+    <section class="questions reveal" id="questions" aria-label="Questions">
       <div class="in">
         <div class="q-head">
           <p class="kicker">Straight answers</p>
@@ -288,7 +299,7 @@
       </div>
     </section>
 
-    <section class="close" id="contact" aria-label="Contact">
+    <section class="close reveal" id="contact" aria-label="Contact">
       <div class="in close-grid">
         <div>
           <p class="kicker">Next</p>
@@ -365,6 +376,70 @@
       navigator.clipboard.writeText('contact@revispro.com').then(() => flash('Copied'), selectMail);
     } catch (e) { selectMail(); }
   });
+})();
+  </script>
+  <script>
+(() => {
+  const motion = document.documentElement.classList.contains('motion');
+  if (!motion) return;
+
+  const seen = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) entry.target.classList.add('is-in');
+    });
+  }, { threshold: 0.16, rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.reveal').forEach((el) => {
+    el.classList.remove('is-in');
+    seen.observe(el);
+  });
+
+  const screen = document.getElementById('phone-screen');
+  const beats = ['call', 'missed', 'sending', 'sent', 'reply', 'alert'];
+  const hold = { call: 1400, missed: 1100, sending: 1000, sent: 1200, reply: 1400, alert: 2200 };
+  let timer = 0;
+  let playing = false;
+  function go(i) {
+    if (!playing) return;
+    const beat = beats[i % beats.length];
+    screen.dataset.beat = beat;
+    timer = window.setTimeout(() => go(i + 1), hold[beat]);
+  }
+  function start() {
+    window.clearTimeout(timer);
+    playing = true;
+    go(0);
+  }
+  function stop() {
+    playing = false;
+    window.clearTimeout(timer);
+  }
+  const phone = document.getElementById('phone-shift');
+  const watch = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) start();
+      else stop();
+    });
+  }, { threshold: 0.35 });
+  if (phone) watch.observe(phone);
+
+  const depth = document.getElementById('hero-depth');
+  const hero = document.querySelector('.hero');
+  let ticking = false;
+  function parallax() {
+    ticking = false;
+    if (!hero || !phone) return;
+    const rect = hero.getBoundingClientRect();
+    if (rect.bottom < 0 || rect.top > innerHeight) return;
+    const y = Math.max(0, -rect.top);
+    phone.style.transform = 'translate3d(0,' + (y * 0.05).toFixed(2) + 'px,0)';
+    if (depth) depth.style.transform = 'translate3d(0,' + (y * 0.12).toFixed(2) + 'px,0)';
+  }
+  addEventListener('scroll', () => {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(parallax);
+  }, { passive: true });
+  parallax();
 })();
   </script>
 </body>
