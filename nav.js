@@ -37,6 +37,6 @@
   });
 
   window.addEventListener("resize", function () {
-    if (window.matchMedia("(min-width: 601px)").matches) setOpen(false);
+    if (window.matchMedia("(min-width: 880px)").matches) setOpen(false);
   });
 })();
