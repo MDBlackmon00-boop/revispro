@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="look-signal">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="When a Phoenix-area home-service business misses a call, the caller gets one text back in seconds. After the job, one request for an honest Google review. $496 due today ($199 setup + first month), then $297 a month.">
+  <meta name="description" content="When a local trades or home-service business misses a call, that caller gets one text. Reply CALL and an automated AI voice calls back once to help book a time. $496 today ($297 setup + first month), then $199 a month.">
   <meta name="theme-color" content="#1A2A22">
   <link rel="canonical" href="https://revispro.com/">
   <link rel="icon" href="favicon.ico" sizes="any">
@@ -14,304 +14,273 @@
   <meta property="og:site_name" content="Revis Pro">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://revispro.com/">
-  <meta property="og:title" content="Revis Pro LLC · Missed-call text-back">
-  <meta property="og:description" content="One text back when a call is missed, and one post-job request for an honest Google review. $496 due today ($199 setup + first month), then $297 a month.">
+  <meta property="og:title" content="Revis Pro LLC · Turn missed calls into booked jobs">
+  <meta property="og:description" content="One text when a call is missed. Reply CALL and an automated AI voice calls back once to help book a time. $496 today ($297 setup + first month), then $199 a month.">
   <meta name="twitter:card" content="summary_large_image">
   <meta property="og:image" content="https://revispro.com/og.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Revis Pro logo">
+  <meta property="og:image:alt" content="Revis Pro. Turn missed calls into booked jobs. Reply CALL for one automated callback.">
   <meta name="twitter:image" content="https://revispro.com/og.png">
-  <meta name="twitter:image:alt" content="Revis Pro logo">
-  <meta name="twitter:title" content="Revis Pro LLC · Missed-call text-back">
-  <meta name="twitter:description" content="One text back when a call is missed, and one post-job request for an honest Google review. $496 due today ($199 setup + first month), then $297 a month.">
-  <title>Revis Pro LLC · Missed-call text-back</title>
-  <script>document.documentElement.classList.add(matchMedia("(prefers-reduced-motion: reduce)").matches ? "reduce" : "motion");</script>
+  <meta name="twitter:image:alt" content="Revis Pro. Turn missed calls into booked jobs. Reply CALL for one automated callback.">
+  <meta name="twitter:title" content="Revis Pro LLC · Turn missed calls into booked jobs">
+  <meta name="twitter:description" content="One text when a call is missed. Reply CALL and an automated AI voice calls back once to help book a time. $496 today ($297 setup + first month), then $199 a month.">
+  <title>Revis Pro LLC · Turn missed calls into booked jobs</title>
+  <script>
+  (function () {
+    var root = document.documentElement;
+    var look = new URLSearchParams(location.search).get("look");
+    if (look === "poster" || look === "signal" || look === "grain") {
+      root.classList.remove("look-signal", "look-poster", "look-grain");
+      root.classList.add("look-" + look);
+    }
+    root.classList.add(matchMedia("(prefers-reduced-motion: reduce)").matches ? "reduce" : "motion");
+  })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,560;0,9..144,650;1,9..144,560&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,560;1,9..144,500&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="home.css">
 </head>
 <body class="home">
+  <a class="skip" href="#top">Skip to content</a>
   <header class="site-header" id="nav">
     <div class="nav-in">
-      <a class="brand" href="#top" aria-label="Revis Pro"><img src="logo-mark.svg" alt="Revis Pro" width="32" height="32"><span>Revis Pro</span></a>
-      <a class="btn btn-primary nav-cta-mobile" href="https://whop.com/checkout/plan_KRGWlGrntpjrY" target="_blank" rel="noopener">Get set up</a>
+      <a class="brand" href="#top" aria-label="Revis Pro"><img src="logo-mark.svg" alt="" width="32" height="32"><span>Revis Pro</span></a>
+      <a class="btn btn-primary nav-cta-mobile" href="https://whop.com/checkout/plan_KRGWlGrntpjrY" target="_blank" rel="noopener">Get set up<span class="sr"> (opens in a new tab)</span></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
         <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
       </button>
       <nav id="site-nav" aria-label="Main">
         <a href="#how">How it works</a>
         <a href="#pricing">Pricing</a>
+        <a href="#consent">Consent</a>
         <a href="#contact">Contact</a>
-        <a href="terms.html">Legal</a>
-        <a class="btn btn-primary nav-cta-desktop" href="https://whop.com/checkout/plan_KRGWlGrntpjrY" target="_blank" rel="noopener">Get set up</a>
+        <a class="btn btn-primary nav-cta-desktop" href="https://whop.com/checkout/plan_KRGWlGrntpjrY" target="_blank" rel="noopener">Get set up<span class="sr"> (opens in a new tab)</span></a>
       </nav>
     </div>
-    <div class="progress" id="prog" aria-hidden="true"></div>
   </header>
 
   <main>
     <section class="hero" id="top">
-      <div class="hero-depth" id="hero-depth" aria-hidden="true"></div>
+      <div class="hero-veil" aria-hidden="true"></div>
+      <div class="hero-orb" aria-hidden="true"></div>
+      <div class="grain" aria-hidden="true"></div>
+      <svg class="hero-signal" viewBox="0 0 1000 220" preserveAspectRatio="none" aria-hidden="true">
+        <path id="hero-signal-path" d="M-40 150C80 150 140 36 280 42c180 8 200 150 360 92 150-54 220-70 420-40"/>
+      </svg>
       <div class="in hero-grid">
         <div class="hero-copy">
-          <p class="kicker">Phoenix area · 4:12 pm · July</p>
-          <h1><span>Turn missed calls</span> <em>into booked jobs.</em></h1>
-          <p class="lede">A caller who gets voicemail may try the next company. One text goes back in seconds, while the crew is on a roof, under a sink, or already closed, so that call can still become a booked job.</p>
-          <p class="lede">You get the alert and answer from your own phone. After the job, one review request. Nothing else sends. Not every call will book.</p>
+          <h1>Turn missed calls <em>into booked jobs.</em></h1>
+          <p class="sub">Reply CALL, and an automated AI voice calls back to book a time.</p>
           <div class="cta-row">
-            <a class="btn btn-primary" href="https://whop.com/checkout/plan_KRGWlGrntpjrY" target="_blank" rel="noopener">Get set up</a>
-            <a class="btn btn-ghost" href="#how">See how it works</a>
+            <a class="btn btn-primary" href="https://whop.com/checkout/plan_KRGWlGrntpjrY" target="_blank" rel="noopener">Get set up<span class="sr"> (opens in a new tab)</span></a>
+            <a class="btn btn-ghost" href="#how">See the sequence</a>
           </div>
-          <p class="hero-meta">HVAC · Plumbing · Electrical · Roofing · Cleaning · Landscaping</p>
-          <p class="hero-meta">$496 today ($199 setup + first month), then $297/month · no trial</p>
+          <p class="hero-meta">Local trades and home services</p>
+          <p class="hero-meta">$496 today ($297 setup + first month), then $199/month</p>
         </div>
-
-        <figure class="phone">
-          <div class="phone-shift" id="phone-shift">
+        <figure class="phone hero-phone">
+          <div class="phone-shift">
             <div class="phone-frame">
               <div class="island" aria-hidden="true"></div>
-              <div class="screen" id="phone-screen" data-beat="call">
+              <div class="screen" id="phone-screen" data-beat="missed">
                 <div class="status" aria-hidden="true"><span>4:12</span><span class="sig"><i></i><i></i><i></i></span></div>
                 <p class="screen-label">Sample · not a client</p>
                 <div class="stage-stack">
-                  <div class="stage stage-call">
-                    <p class="call-kicker">Incoming call</p>
-                    <p class="call-num">(480) 555-0142</p>
-                    <p class="call-sub">Palo Verde Cooling</p>
-                  </div>
                   <div class="stage stage-thread">
                     <p class="missed-flag">Missed call</p>
-                    <p class="send-label"><span class="sending">Sending text…</span><span class="sent">Text sent</span></p>
-                    <div class="alert-slot">
-                      <div class="alert-note msg-alert">
-                        <b>Owner alert</b>
-                        <p>Missed call from (480) 555-0142 at Jul 14, 4:12 PM. We texted them. Their reply will be sent to you here. - Revis Pro</p>
-                      </div>
-                    </div>
+                    <p class="send-label"><span class="sent">Text sent</span></p>
                     <div class="bubble out msg-text">
-                      <p>Hi, this is Palo Verde Cooling. Sorry we missed your call! What heating or cooling issue can we help with? Reply here and we will text you back soon. If this is an emergency, call 911. Reply STOP to opt out.</p>
+                      <p>Sorry we missed your call. This is Revis Pro. Reply here with what you need, or reply CALL and we'll call you right back. Reply STOP to opt out.</p>
                     </div>
                     <div class="bubble in msg-reply">
-                      <p>AC isn’t cooling.</p>
+                      <p>CALL</p>
                       <span>Sample reply</span>
                     </div>
+                    <p class="calling-flag">Calling back</p>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-          <figcaption>Palo Verde Cooling is a made-up Phoenix HVAC shop. (480) 555-0142 is not a customer. The text-back is the HVAC wording with no booking link on file. After the job, one review request goes out. Nothing else sends.</figcaption>
+          <figcaption>Sample sequence, not a customer. A callback happens only if the reply is CALL.</figcaption>
         </figure>
       </div>
     </section>
 
-    <section class="hour reveal" aria-label="The hour a call is missed">
+    <section class="band" id="how">
       <div class="in">
-        <div class="hour-grid">
-          <div>
-            <p class="kicker kicker-light">The hour</p>
-            <h2>One afternoon. Three places you can’t pick up.</h2>
+        <h2>The call comes back.</h2>
+        <div class="steps-c">
+          <div class="split-steps">
+            <ol class="flow-list">
+              <li class="flow-step">
+                <span class="step-dot" aria-hidden="true"></span>
+                <div class="flow-copy">
+                  <p class="flow-no">1.</p>
+                  <h3 class="flow-big">A call is missed</h3>
+                  <p class="flow-label">The sequence starts only when the call is not answered.</p>
+                </div>
+              </li>
+              <li class="flow-step">
+                <span class="step-dot" aria-hidden="true"></span>
+                <div class="flow-copy">
+                  <p class="flow-no">2.</p>
+                  <h3 class="flow-big">One text goes out</h3>
+                  <blockquote class="flow-quote"><p>Sorry we missed your call. This is Revis Pro. Reply here with what you need, or reply CALL and we'll call you right back. Reply STOP to opt out.</p></blockquote>
+                  <p class="flow-label">At most one text per 24 hours.</p>
+                </div>
+              </li>
+              <li class="flow-step">
+                <span class="step-dot" aria-hidden="true"></span>
+                <div class="flow-copy">
+                  <p class="flow-no">3.</p>
+                  <h3 class="flow-big">Two ways to call back</h3>
+                  <p class="flow-label">The client can call the person back from their own phone after the alert. Or the caller replies CALL. Only a CALL reply triggers the automated callback. No reply means nothing further.</p>
+                </div>
+              </li>
+              <li class="flow-step">
+                <span class="step-dot" aria-hidden="true"></span>
+                <div class="flow-copy">
+                  <p class="flow-no">4.</p>
+                  <h3 class="flow-big">The assistant calls back</h3>
+                  <p class="flow-label">Within about 5 minutes, between 8 AM and 8 PM, an automated AI assistant calls back once. It identifies itself as automated and helps book a time. This call happens only after a CALL reply.</p>
+                </div>
+              </li>
+            </ol>
+            <div class="seq-stage">
+              <div class="seq-phone" data-beat="back">
+                <div class="seq-screen">
+                  <div class="seq-layer seq-missed"><p class="mini-kicker">Missed call</p><p class="flow-label">No answer</p></div>
+                  <div class="seq-layer seq-text"><p class="mini-sms">Sorry we missed your call. This is Revis Pro. Reply here with what you need, or reply CALL and we'll call you right back. Reply STOP to opt out.</p></div>
+                  <div class="seq-layer seq-choice"><p class="mini-kicker">Own phone</p><p class="mini-call">CALL</p></div>
+                  <div class="seq-layer seq-back"><div class="booked-card"><p class="beat-big">Calling back</p><p class="beat-label">Automated assistant, about 5 minutes, 8 AM to 8 PM.</p></div></div>
+                </div>
+              </div>
+            </div>
           </div>
-          <article>
-            <p class="time">4:12 pm</p>
-            <h3>On the roof</h3>
-            <p>July sun, a crew on shingles, the office line ringing in a truck. The call is missed. Your main number stays the same. Unanswered calls go to your Revis Pro number.</p>
-          </article>
-          <article>
-            <p class="time">After close</p>
-            <h3>Shop’s dark</h3>
-            <p>The one text says you’re closed and when you’ll reply. It is still one message. A second call from the same number inside 24 hours does not send another text-back.</p>
-          </article>
-          <article>
-            <p class="time">Under a sink</p>
-            <h3>Hands full</h3>
-            <p>Plumbing, electrical, roofing, cleaning, landscaping: same pattern. One reply to the person who just called. You text them back from your own phone.</p>
-          </article>
         </div>
       </div>
     </section>
 
-    <section class="how reveal" id="how" aria-label="How it works">
-      <div class="in how-grid">
-        <div>
-          <p class="kicker">Dispatch</p>
-          <h2>What actually goes out.</h2>
-          <ol class="rail">
-            <li>
-              <span class="step-no">01</span>
-              <div>
-                <h3>You miss a call.</h3>
-                <p>This only runs when nobody answers. The caller reaches your Revis Pro number. The number customers already dial does not change.</p>
-              </div>
-            </li>
-            <li>
-              <span class="step-no">02</span>
-              <div>
-                <h3>They get one text, in seconds.</h3>
-                <p>It names the business, asks what they need, and ends with Reply STOP to opt out. Wording is set for the trade. Emergency trades add a line to call 911. A booking link is included only if one is on file, and only as a way to answer the request. No coupons, discounts, or sales language.</p>
-              </div>
-            </li>
-            <li>
-              <span class="step-no">03</span>
-              <div>
-                <h3>You get the alert.</h3>
-                <p>The missed-call notice, and any reply, go to your cell and email. You answer from your own phone. Nothing starts an automated conversation after that.</p>
-              </div>
-            </li>
-            <li>
-              <span class="step-no">04</span>
-              <div>
-                <h3>After the job, one review text.</h3>
-                <p>You or your tech triggers it. Same honest request for every customer. Nothing offered in return. Only people who agreed to be texted about the service. Once per customer per 180 days, between 9am and 7pm in your local time.</p>
-              </div>
-            </li>
-          </ol>
-        </div>
-        <aside class="limits">
-          <h3>On the ticket</h3>
-          <ul>
-            <li>The texting number</li>
-            <li>Carrier registration</li>
-            <li>Wording for your trade</li>
-            <li>Testing before it goes live</li>
-            <li>A weekly summary email</li>
-            <li>STOP, and a record of the opt-out</li>
-          </ul>
-          <h3>Not on the ticket</h3>
-          <ul>
-            <li>A follow-up text if they don’t reply</li>
-            <li>A promo, coupon, or discount</li>
-            <li>A blast to an old customer list</li>
-            <li>A gift for leaving a review</li>
-            <li>A promise of more jobs</li>
-          </ul>
-          <p>This is not legal advice. The <a href="sms-terms.html">SMS Terms</a> are the program rules.</p>
-        </aside>
+    <section class="quote-band band" id="message">
+      <div class="grain" aria-hidden="true"></div>
+      <div class="in">
+        <h2>The text.</h2>
+        <p class="quote-kicker">Word for word</p>
+        <blockquote>
+          <p>Sorry we missed your call. This is Revis Pro. Reply here with what you need, or reply CALL and we'll call you right back. Reply STOP to opt out.</p>
+        </blockquote>
+        <ul class="rule-list">
+          <li><strong>Once a day</strong><span>At most one text per 24 hours to that number.</span></li>
+        </ul>
       </div>
     </section>
 
-    <section class="pricing reveal" id="pricing" aria-label="Pricing">
+    <section class="band" id="consent">
+      <div class="in split">
+        <h2>Only after they reply CALL.</h2>
+        <div class="prose">
+          <p>A missed call sends one text. It does not start the automated callback. The client can call the person back from their own phone after the alert. The automated call happens only if the caller replies CALL. Reply STOP to opt out of texts at any time.</p>
+          <p>Read the <a href="sms-opt-in.html">SMS opt-in</a> and the <a href="sms-terms.html">SMS Terms</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="pricing">
       <div class="in price-grid">
-        <div class="price-lead">
-          <p class="kicker">The decision</p>
-          <h2>One monthly price for the missed call and the review text.</h2>
-          <p>Month-to-month. Cancel with 30 days’ notice. That is subject to the final signed agreement. Carriers have to approve business texting before any message goes out. That can take from a few days to a few weeks. We file the paperwork. There is no free trial.</p>
-          <p class="price-links">Read <a href="billing.html">billing</a>, <a href="terms.html">terms</a>, and <a href="sms-terms.html">SMS terms</a>.</p>
+        <div>
+          <h2>One price.</h2>
+          <p class="prose">Missed call, one text, then either the client calls back from their own phone after the alert, or a CALL reply brings one automated callback. Month-to-month. There is no free trial.</p>
+          <p class="prose">Read <a href="billing.html">billing</a>, <a href="terms.html">terms</a>, and <a href="sms-terms.html">SMS terms</a>.</p>
         </div>
         <article class="ticket">
-          <header class="ticket-top">
-            <span>Service ticket</span>
-            <span>Phoenix trades</span>
-          </header>
-          <h3>Missed-call text-back</h3>
-          <p class="ticket-sub">Owner alert included. One post-job review request included.</p>
-          <p class="price"><span class="amt">$496</span><span class="per">due today</span></p>
-          <p class="setup"><span>$199 setup + first month</span><b>then $297/mo</b></p>
-          <ul class="ticket-lines">
-            <li>One text when a call is missed</li>
-            <li>Alert to your cell and email</li>
-            <li>One review request after the job</li>
-            <li>Number, registration, wording, testing</li>
-            <li>Weekly summary email</li>
+          <p class="amt">$496</p>
+          <p class="per">$297 setup + first month, then $199/month</p>
+          <ul>
+            <li>1. A missed call</li>
+            <li>2. One text: reply CALL and we'll call you right back</li>
+            <li>3. The client calls them back from their own phone after the alert</li>
+            <li>4. Or the caller replies CALL. Only that reply triggers the automated callback, within about 5 minutes, 8 AM to 8 PM. It identifies itself and helps book a time</li>
           </ul>
-          <a class="btn btn-primary" href="https://whop.com/checkout/plan_KRGWlGrntpjrY" target="_blank" rel="noopener">Get set up</a>
-          <p class="ticket-fine">$496 today ($199 setup + first month), then $297/month. The $199 setup fee is refundable until we start setup work. After setup begins, it is non-refundable. Same number does not get a second text-back within 24 hours. No automated follow-up if they don’t reply.</p>
+          <a class="btn btn-primary" href="https://whop.com/checkout/plan_KRGWlGrntpjrY" target="_blank" rel="noopener">Get set up<span class="sr"> (opens in a new tab)</span></a>
+          <p class="fine">$496 today ($297 setup + first month), then $199/month. The $297 setup fee is refundable until we start setup work. After setup begins, it is non-refundable. Cancel with 30 days’ notice, subject to the signed agreement. Details are on the <a href="billing.html">billing page</a>.</p>
         </article>
       </div>
     </section>
 
-    <section class="sheet reveal" id="example" aria-label="Example math">
+    <section class="band" id="example">
       <div class="in">
-        <div class="sheet-head">
-          <div>
-            <p class="kicker">Worksheet</p>
-            <h2>What the math could look like.</h2>
-          </div>
-          <p class="stamp">Example only</p>
-        </div>
-        <p class="sheet-warn">These are assumptions, not results and not a promise. Swap in your own missed calls, reply rate, and average job.</p>
-        <dl class="ledger">
-          <div><dt>Calls you miss in a month</dt><dd>20</dd></div>
-          <div><dt>Share that reply and book</dt><dd>25%</dd></div>
-          <div><dt>Jobs in this example</dt><dd>5</dd></div>
-          <div><dt>Average job value</dt><dd>$350</dd></div>
-          <div><dt>Revenue in this example</dt><dd>$1,750</dd></div>
-          <div><dt>Revis Pro, per month</dt><dd>$297</dd></div>
-        </dl>
-        <p class="formula">Formula: missed calls × share that book × average job value. 20 × 25% × $350 = $1,750 here. If you miss fewer calls, or fewer people reply, the result is smaller. We can’t predict how many will reply or book.</p>
-      </div>
-    </section>
-
-    <section class="questions reveal" id="questions" aria-label="Questions">
-      <div class="in">
-        <div class="q-head">
-          <p class="kicker">Straight answers</p>
-          <h2>Questions from the truck.</h2>
-        </div>
-        <div class="faq">
-          <div>
-            <h3>Does my number change?</h3>
-            <p>No. Unanswered calls go to your Revis Pro number. The number on the truck and the Google listing stays yours.</p>
-          </div>
-          <div>
-            <h3>What gets sent?</h3>
-            <p>One text, right away, only to the person who just called. If they don’t reply, nothing else is sent. After hours, that one text says when you will reply.</p>
-          </div>
-          <div>
-            <h3>Who answers the reply?</h3>
-            <p>You do, from your own phone. The reply is also sent to your cell and email. No bot keeps the thread going.</p>
-          </div>
-          <div>
-            <h3>I already answer my phone.</h3>
-            <p>This only triggers on calls you miss. A roof, a crawlspace, or a closed shop is enough.</p>
-          </div>
-          <div>
-            <h3>Can you text my old customers?</h3>
-            <p>No. We reply to people who contact you, and we ask for a review after a finished job. Mass texting is a different service.</p>
-          </div>
-          <div>
-            <h3>How do reviews work?</h3>
-            <p>You or your tech triggers one text with your Google review link. Same wording for every customer. Nothing in exchange. Only customers who agreed to texts about the service.</p>
-          </div>
-          <div>
-            <h3>Can you guarantee jobs?</h3>
-            <p>No. We can show the texts and the price. We can’t promise how many people will reply or book.</p>
-          </div>
-          <div>
-            <h3>Is this legal advice?</h3>
-            <p>No. The program is built as one reply to the person who called, with a clear opt-out and no promotion in the text-back. Read the <a href="sms-terms.html">SMS Terms</a> or email <a href="mailto:contact@revispro.com">contact@revispro.com</a>.</p>
-          </div>
-          <div>
-            <h3>When does it go live?</h3>
-            <p>After the carriers approve business texting. A few days to a few weeks. We don’t set that clock. We do the paperwork.</p>
-          </div>
-          <div>
-            <h3>What is due at signup?</h3>
-            <p>$496 today ($199 setup + first month), then $297 a month. There is no trial. The $199 setup fee is refundable until we start setup work. After setup begins, it is non-refundable.</p>
-          </div>
-          <div>
-            <h3>How do I cancel?</h3>
-            <p>Month-to-month, with 30 days’ notice, subject to the signed agreement. Details are on the <a href="billing.html">billing page</a>.</p>
-          </div>
+        <p class="stamp">Example only</p>
+        <h2>Example math, not a promise.</h2>
+        <p class="prose">These are assumptions, not results. Swap in your own missed calls, reply rate, and average job. We can’t predict how many people will reply or book.</p>
+        <div class="sheet" style="margin-top:24px;padding:8px 22px 18px;border-radius:18px;">
+          <dl class="ledger">
+            <div><dt>Calls you miss in a month</dt><dd>20</dd></div>
+            <div><dt>Share that reply and book, in this example</dt><dd>25%</dd></div>
+            <div><dt>Jobs in this example</dt><dd>5</dd></div>
+            <div><dt>Average job value</dt><dd>$350</dd></div>
+            <div><dt>Revenue in this example</dt><dd>$1,750</dd></div>
+            <div><dt>Revis Pro, per month</dt><dd>$199</dd></div>
+          </dl>
+          <p class="formula">Formula: missed calls × share that book × average job value. 20 × 25% × $350 = $1,750 here. If you miss fewer calls, or fewer people reply, the result is smaller.</p>
         </div>
       </div>
     </section>
 
-    <section class="close reveal" id="contact" aria-label="Contact">
+    <section class="band" id="questions">
+      <div class="in">
+        <h2>Straight answers.</h2>
+        <div class="faq" style="margin-top:28px;">
+          <details>
+            <summary>What text goes out?</summary>
+            <p>One text, to the person who just called: “Sorry we missed your call. This is Revis Pro. Reply here with what you need, or reply CALL and we'll call you right back. Reply STOP to opt out.” At most one text per 24 hours.</p>
+          </details>
+          <details>
+            <summary>What if the caller replies CALL?</summary>
+            <p>One automated AI-voice assistant calls back once, within about five minutes, between 8 AM and 8 PM. It identifies itself as automated and helps book a time. Only the reply CALL starts that call.</p>
+          </details>
+          <details>
+            <summary>Can the client call them back?</summary>
+            <p>Yes. After the alert, the client calls the person back from their own phone. That does not require a CALL reply.</p>
+          </details>
+          <details>
+            <summary>What if they do not reply?</summary>
+            <p>Nothing further. No follow-up text. The client can still call them back from their own phone.</p>
+          </details>
+          <details>
+            <summary>What does it cost?</summary>
+            <p>$496 today ($297 setup + first month), then $199 a month. There is no free trial. The $297 setup fee is refundable until we start setup work. After setup begins, it is non-refundable. Month-to-month, with 30 days’ notice, subject to the signed agreement. See <a href="billing.html">billing</a>.</p>
+          </details>
+          <details>
+            <summary>How does a caller opt out?</summary>
+            <p>Reply STOP to any text. The callback happens only after the caller replies CALL. Read the <a href="sms-opt-in.html">SMS opt-in</a> and the <a href="sms-terms.html">SMS Terms</a>.</p>
+          </details>
+          <details>
+            <summary>Can you guarantee booked jobs?</summary>
+            <p>No. The math higher on this page is an example, not a promise.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="band close" id="contact">
       <div class="in close-grid">
         <div>
-          <p class="kicker">Next</p>
-          <h2>Book a 15-minute demo.</h2>
-          <p>Bring the business name and the trade. We’ll walk through the texts a caller would get. We can’t promise how many people will reply.</p>
+          <h2>Talk it through.</h2>
+          <p>Call or email. Bring the business name and the trade. We can’t promise how many people will reply.</p>
           <a class="big-phone" href="tel:+18885948001">+1 (888) 594-8001</a>
+          <p class="address">4611 E Chandler Blvd, Ste 112 #4244, Phoenix, AZ 85048</p>
         </div>
         <div class="close-actions">
-          <a class="btn btn-primary" href="https://whop.com/checkout/plan_KRGWlGrntpjrY" target="_blank" rel="noopener">Get set up</a>
-          <div class="mail"><a id="mail-text" href="mailto:contact@revispro.com">contact@revispro.com</a><button type="button" class="copy" id="copy-email">Copy email</button></div>
+          <a class="btn btn-primary" href="https://whop.com/checkout/plan_KRGWlGrntpjrY" target="_blank" rel="noopener">Get set up<span class="sr"> (opens in a new tab)</span></a>
+          <div class="mail">
+            <a id="mail-text" href="mailto:contact@revispro.com">contact@revispro.com</a>
+            <button type="button" class="copy" id="copy-email">Copy email</button>
+          </div>
           <span class="sr" aria-live="polite" id="copy-status"></span>
         </div>
       </div>
@@ -322,128 +291,57 @@
     <div class="in">
       <div class="foot-in">
         <div>
-          <a class="brand" href="#top" aria-label="Revis Pro"><img src="logo-mark.svg" alt="Revis Pro" width="32" height="32"><span>Revis Pro</span></a>
-          <p>One text back when a call is missed. One review request after the job.</p>
+          <a class="brand" href="#top" aria-label="Revis Pro"><img src="logo-mark.svg" alt="" width="32" height="32"><span>Revis Pro</span></a>
+          <p>One text when a call is missed. The client can call back from their own phone, or the caller replies CALL for one automated callback.</p>
         </div>
         <nav aria-label="Footer">
           <a href="#how">How it works</a>
           <a href="#pricing">Pricing</a>
           <a href="terms.html">Terms</a>
-          <a href="sms-terms.html">SMS Terms</a>
-          <a href="sms-opt-in.html">Opt-in</a>
           <a href="privacy.html">Privacy</a>
+          <a href="sms-terms.html">SMS Terms</a>
+          <a href="sms-opt-in.html">SMS opt-in</a>
           <a href="billing.html">Billing</a>
           <a href="mailto:contact@revispro.com">Email contact</a>
         </nav>
       </div>
-      <div class="legal-line"><span>© Revis Pro LLC</span><span>4611 E Chandler Blvd, Ste 112 #4244, Phoenix, AZ 85048</span><span><a href="tel:+18885948001">+1 (888) 594-8001</a></span></div>
+      <div class="legal-line">
+        <span>© Revis Pro LLC</span>
+        <span>4611 E Chandler Blvd, Ste 112 #4244, Phoenix, AZ 85048</span>
+        <span><a href="tel:+18885948001">+1 (888) 594-8001</a></span>
+      </div>
     </div>
   </footer>
 
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
   <script src="nav.js"></script>
+  <script src="motion.js"></script>
   <script>
-(() => {
-  const nav = document.getElementById('nav');
-  const prog = document.getElementById('prog');
-  const root = document.documentElement;
-  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
-  function render() {
-    const max = Math.max(1, root.scrollHeight - innerHeight);
-    const y = window.scrollY;
-    if (prog) prog.style.transform = `scaleX(${clamp(y / max).toFixed(4)})`;
-    if (nav) nav.classList.toggle('scrolled', y > 8);
-  }
-  render();
-  addEventListener('scroll', () => requestAnimationFrame(render), { passive: true });
-  addEventListener('resize', render);
-
-  const copyBtn = document.getElementById('copy-email');
-  const copyStatus = document.getElementById('copy-status');
-  if (!copyBtn) return;
-  const flash = msg => {
-    copyBtn.textContent = msg;
-    copyStatus.textContent = msg === 'Copy email' ? '' : msg;
-    clearTimeout(flash.t);
-    flash.t = setTimeout(() => { copyBtn.textContent = 'Copy email'; }, 1800);
-  };
-  const selectMail = () => {
-    const range = document.createRange();
-    range.selectNodeContents(document.getElementById('mail-text'));
-    const s = getSelection();
-    s.removeAllRanges();
-    s.addRange(range);
-    flash('Selected');
-  };
-  copyBtn.addEventListener('click', () => {
-    try {
-      navigator.clipboard.writeText('contact@revispro.com').then(() => flash('Copied'), selectMail);
-    } catch (e) { selectMail(); }
-  });
-})();
-  </script>
-  <script>
-(() => {
-  const motion = document.documentElement.classList.contains('motion');
-  if (!motion) return;
-
-  const seen = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) entry.target.classList.add('is-in');
+  (function () {
+    var copyBtn = document.getElementById("copy-email");
+    var copyStatus = document.getElementById("copy-status");
+    if (!copyBtn) return;
+    var flash = function (msg) {
+      copyBtn.textContent = msg;
+      copyStatus.textContent = msg === "Copy email" ? "" : msg;
+      clearTimeout(flash.t);
+      flash.t = setTimeout(function () { copyBtn.textContent = "Copy email"; }, 1800);
+    };
+    var selectMail = function () {
+      var range = document.createRange();
+      range.selectNodeContents(document.getElementById("mail-text"));
+      var s = getSelection();
+      s.removeAllRanges();
+      s.addRange(range);
+      flash("Selected");
+    };
+    copyBtn.addEventListener("click", function () {
+      try {
+        navigator.clipboard.writeText("contact@revispro.com").then(function () { flash("Copied"); }, selectMail);
+      } catch (e) { selectMail(); }
     });
-  }, { threshold: 0.16, rootMargin: '0px 0px -8% 0px' });
-  document.querySelectorAll('.reveal').forEach((el) => {
-    el.classList.remove('is-in');
-    seen.observe(el);
-  });
-
-  const screen = document.getElementById('phone-screen');
-  const beats = ['call', 'missed', 'sending', 'sent', 'reply', 'alert'];
-  const hold = { call: 1400, missed: 1100, sending: 1000, sent: 1200, reply: 1400, alert: 2200 };
-  let timer = 0;
-  let playing = false;
-  function go(i) {
-    if (!playing) return;
-    const beat = beats[i % beats.length];
-    screen.dataset.beat = beat;
-    timer = window.setTimeout(() => go(i + 1), hold[beat]);
-  }
-  function start() {
-    window.clearTimeout(timer);
-    playing = true;
-    go(0);
-  }
-  function stop() {
-    playing = false;
-    window.clearTimeout(timer);
-  }
-  const phone = document.getElementById('phone-shift');
-  const watch = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) start();
-      else stop();
-    });
-  }, { threshold: 0.35 });
-  if (phone) watch.observe(phone);
-
-  const depth = document.getElementById('hero-depth');
-  const hero = document.querySelector('.hero');
-  let ticking = false;
-  function parallax() {
-    ticking = false;
-    if (!hero || !phone) return;
-    const rect = hero.getBoundingClientRect();
-    if (rect.bottom < 0 || rect.top > innerHeight) return;
-    const y = Math.max(0, -rect.top);
-    phone.style.transform = 'translate3d(0,' + (y * 0.05).toFixed(2) + 'px,0)';
-    if (depth) depth.style.transform = 'translate3d(0,' + (y * 0.12).toFixed(2) + 'px,0)';
-  }
-  addEventListener('scroll', () => {
-    if (ticking) return;
-    ticking = true;
-    requestAnimationFrame(parallax);
-  }, { passive: true });
-  parallax();
-})();
+  })();
   </script>
 </body>
 </html>
