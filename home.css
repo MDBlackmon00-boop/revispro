@@ -725,7 +725,7 @@ html.motion .seq-back .booked-card { transform: none; }
 .hero-phone .sig i:nth-child(1) { height: 4px; }
 .hero-phone .sig i:nth-child(2) { height: 7px; }
 .hero-phone .sig i:nth-child(3) { height: 10px; background: #E07A3D; }
-.hero-phone .stage-stack { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
+.hero-phone .stage-stack { flex: 0 0 auto; min-height: 0; display: flex; flex-direction: column; }
 .hero-phone .screen-label,
 .hero-phone .missed-flag,
 .hero-phone .send-label,
@@ -738,19 +738,19 @@ html.motion .seq-back .booked-card { transform: none; }
   text-transform: uppercase;
   color: #C2410C;
 }
-.hero-phone .screen-label { margin-bottom: 4px; flex: 0 0 auto; }
+.hero-phone .screen-label { margin-top: auto; margin-bottom: 16px; flex: 0 0 auto; }
 .hero-phone .stage-thread {
-  flex: 1 1 auto;
+  flex: 0 0 auto;
   min-height: 0;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: 16px;
+  justify-content: flex-start;
+  gap: 14px;
 }
 .hero-phone .send-label { position: relative; height: 16px; flex: 0 0 auto; }
 .hero-phone .send-label span { position: absolute; left: 0; right: 0; }
 .hero-phone .path-slot { display: grid; flex: 0 0 auto; }
-.hero-phone .path { grid-area: 1 / 1; display: flex; flex-direction: column; gap: 12px; }
+.hero-phone .path { grid-area: 1 / 1; display: flex; flex-direction: column; gap: 20px; }
 .hero-phone .bubble { width: fit-content; max-width: 92%; border-radius: 16px; padding: 12px; }
 .hero-phone .bubble p { margin: 0; font-size: 15px; line-height: 1.35; overflow-wrap: anywhere; }
 .hero-phone .bubble.out {
