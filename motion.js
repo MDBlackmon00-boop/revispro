@@ -128,49 +128,8 @@
 
   if (window.ScrollTrigger) {
     gsap.registerPlugin(window.ScrollTrigger);
-    var steps = gsap.utils.toArray(".steps-a .flow-step");
-    steps.forEach(function (step, i) {
-      var big = step.querySelector(".flow-big");
-      var label = step.querySelector(".flow-label");
-      var dot = step.querySelector(".step-dot");
-      gsap.set([big, label], { y: 18 });
-      gsap.set(dot, { scale: 0.6 });
-      gsap.timeline({
-        scrollTrigger: {
-          trigger: step,
-          start: "top 88%",
-          toggleActions: "play none none reverse"
-        }
-      })
-        .to(dot, { scale: 1, duration: 0.45, ease: "expo.out" }, i * 0.02)
-        .to(big, { y: 0, duration: 0.7, ease: "expo.out" }, 0.04)
-        .to(label, { y: 0, duration: 0.6, ease: "power2.out" }, 0.12);
-    });
-
     if (document.fonts && document.fonts.ready) {
       document.fonts.ready.then(function () { window.ScrollTrigger.refresh(); });
-    }
-  }
-
-  var cards = gsap.utils.toArray(".steps-b .hand-card");
-  if (cards.length && window.ScrollTrigger) {
-    gsap.set(cards, { y: 24 });
-    gsap.to(cards, {
-      y: 0,
-      duration: 0.85,
-      ease: "expo.out",
-      stagger: 0.12,
-      scrollTrigger: { trigger: ".steps-b", start: "top 82%" }
-    });
-    var cardLine = document.querySelector(".steps-b .card-line");
-    if (cardLine) {
-      gsap.fromTo(cardLine, { scaleX: 0 }, {
-        scaleX: 1,
-        duration: 1.05,
-        ease: "power2.out",
-        transformOrigin: "left center",
-        scrollTrigger: { trigger: ".steps-b", start: "top 82%" }
-      });
     }
   }
 

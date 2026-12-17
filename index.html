@@ -121,42 +121,54 @@
     <section class="band" id="how">
       <div class="in">
         <h2>The call comes back.</h2>
-        <div class="flow-layout steps-a">
-          <ol class="flow-list">
-            <li class="flow-step">
-              <span class="step-dot" aria-hidden="true"></span>
-              <div class="flow-copy">
-                <p class="flow-no">1.</p>
-                <h3 class="flow-big">A call is missed</h3>
-                <p class="flow-label">The sequence starts only when the call is not answered.</p>
+        <div class="steps-c">
+          <div class="split-steps">
+            <ol class="flow-list">
+              <li class="flow-step">
+                <span class="step-dot" aria-hidden="true"></span>
+                <div class="flow-copy">
+                  <p class="flow-no">1.</p>
+                  <h3 class="flow-big">A call is missed</h3>
+                  <p class="flow-label">The sequence starts only when the call is not answered.</p>
+                </div>
+              </li>
+              <li class="flow-step">
+                <span class="step-dot" aria-hidden="true"></span>
+                <div class="flow-copy">
+                  <p class="flow-no">2.</p>
+                  <h3 class="flow-big">One text goes out</h3>
+                  <blockquote class="flow-quote"><p>Sorry we missed your call. This is Revis Pro. Reply here with what you need, or reply CALL and we'll call you right back. Reply STOP to opt out.</p></blockquote>
+                  <p class="flow-label">At most one text per 24 hours.</p>
+                </div>
+              </li>
+              <li class="flow-step">
+                <span class="step-dot" aria-hidden="true"></span>
+                <div class="flow-copy">
+                  <p class="flow-no">3.</p>
+                  <h3 class="flow-big">Two ways to call back</h3>
+                  <p class="flow-label">The client can call the person back from their own phone after the alert. Or the caller replies CALL. Only a CALL reply triggers the automated callback. No reply means nothing further.</p>
+                </div>
+              </li>
+              <li class="flow-step">
+                <span class="step-dot" aria-hidden="true"></span>
+                <div class="flow-copy">
+                  <p class="flow-no">4.</p>
+                  <h3 class="flow-big">The assistant calls back</h3>
+                  <p class="flow-label">Within about 5 minutes, between 8 AM and 8 PM, an automated AI assistant calls back once. It identifies itself as automated and helps book a time. This call happens only after a CALL reply.</p>
+                </div>
+              </li>
+            </ol>
+            <div class="seq-stage">
+              <div class="seq-phone" data-beat="back">
+                <div class="seq-screen">
+                  <div class="seq-layer seq-missed"><p class="mini-kicker">Missed call</p><p class="flow-label">No answer</p></div>
+                  <div class="seq-layer seq-text"><p class="mini-sms">Sorry we missed your call. This is Revis Pro. Reply here with what you need, or reply CALL and we'll call you right back. Reply STOP to opt out.</p></div>
+                  <div class="seq-layer seq-choice"><p class="mini-kicker">Own phone</p><p class="mini-call">CALL</p></div>
+                  <div class="seq-layer seq-back"><div class="booked-card"><p class="beat-big">Calling back</p><p class="beat-label">Automated assistant, about 5 minutes, 8 AM to 8 PM.</p></div></div>
+                </div>
               </div>
-            </li>
-            <li class="flow-step">
-              <span class="step-dot" aria-hidden="true"></span>
-              <div class="flow-copy">
-                <p class="flow-no">2.</p>
-                <h3 class="flow-big">One text goes out</h3>
-                <blockquote class="flow-quote"><p>Sorry we missed your call. This is Revis Pro. Reply here with what you need, or reply CALL and we'll call you right back. Reply STOP to opt out.</p></blockquote>
-                <p class="flow-label">At most one text per 24 hours.</p>
-              </div>
-            </li>
-            <li class="flow-step">
-              <span class="step-dot" aria-hidden="true"></span>
-              <div class="flow-copy">
-                <p class="flow-no">3.</p>
-                <h3 class="flow-big">Two ways to call back</h3>
-                <p class="flow-label">The client can call the person back from their own phone after the alert. Or the caller replies CALL. Only a CALL reply triggers the automated callback. No reply means nothing further.</p>
-              </div>
-            </li>
-            <li class="flow-step">
-              <span class="step-dot" aria-hidden="true"></span>
-              <div class="flow-copy">
-                <p class="flow-no">4.</p>
-                <h3 class="flow-big">The assistant calls back</h3>
-                <p class="flow-label">Within about 5 minutes, between 8 AM and 8 PM, an automated AI assistant calls back once. It identifies itself as automated and helps book a time. This call happens only after a CALL reply.</p>
-              </div>
-            </li>
-          </ol>
+            </div>
+          </div>
         </div>
       </div>
     </section>
