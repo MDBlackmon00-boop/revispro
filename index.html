@@ -96,17 +96,29 @@
                     <div class="bubble out msg-text">
                       <p>Sorry we missed your call. This is Revis Pro. Reply here with what you need, or reply CALL and we'll call you right back. Reply STOP to opt out.</p>
                     </div>
-                    <div class="bubble in msg-reply">
-                      <p>CALL</p>
-                      <span>Sample reply</span>
+                    <div class="path-slot">
+                      <div class="path path-text">
+                        <div class="bubble in msg-reply msg-textpath">
+                          <p>AC isn't cooling.</p>
+                          <span>Sample reply</span>
+                        </div>
+                        <p class="path-flag flag-alerted">Sent to the business</p>
+                      </div>
+                      <div class="path path-call">
+                        <div class="bubble in msg-reply msg-callpath">
+                          <p>CALL</p>
+                          <span>Sample reply</span>
+                        </div>
+                        <p class="path-flag flag-calling">Calling back</p>
+                      </div>
                     </div>
-                    <p class="calling-flag">Calling back</p>
                   </div>
                 </div>
+                <div class="composer" aria-hidden="true"><span>Text message</span></div>
               </div>
             </div>
           </div>
-          <figcaption>Sample sequence, not a customer. A callback happens only if the reply is CALL.</figcaption>
+          <figcaption>Sample sequence, not a customer. The reply goes to the business; a callback happens only if the reply is CALL.</figcaption>
         </figure>
       </div>
     </section>

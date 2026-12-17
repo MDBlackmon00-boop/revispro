@@ -23,16 +23,29 @@
 
   var screen = document.getElementById("phone-screen");
   if (screen && screen.querySelector(".stage-thread")) {
-    var phoneBeats = ["missed", "sent", "reply", "calling"];
-    var phoneHold = { missed: 1400, sent: 1700, reply: 1500, calling: 2200 };
-    var phoneMap = { missed: "missed", text: "sent", sent: "sent", call: "reply", reply: "reply", booked: "calling", calling: "calling" };
+    var phoneBeats = [
+      { name: "missed", hold: 1200 },
+      { name: "sent", hold: 1600 },
+      { name: "textreply", hold: 1400 },
+      { name: "alerted", hold: 2000 },
+      { name: "missed", hold: 900 },
+      { name: "sent", hold: 1300 },
+      { name: "callreply", hold: 1400 },
+      { name: "calling", hold: 2200 }
+    ];
+    var phoneMap = {
+      missed: "missed", text: "sent", sent: "sent",
+      textreply: "textreply", alerted: "alerted",
+      call: "callreply", reply: "callreply", callreply: "callreply",
+      booked: "calling", calling: "calling"
+    };
     var phoneTimer = 0;
     var phoneOn = false;
     function phoneGo(i) {
       if (!phoneOn) return;
-      var name = phoneBeats[i % phoneBeats.length];
-      screen.dataset.beat = name;
-      phoneTimer = window.setTimeout(function () { phoneGo(i + 1); }, phoneHold[name]);
+      var step = phoneBeats[i % phoneBeats.length];
+      screen.dataset.beat = step.name;
+      phoneTimer = window.setTimeout(function () { phoneGo(i + 1); }, step.hold);
     }
     if (beat && phoneMap[beat]) {
       screen.dataset.beat = phoneMap[beat];
