@@ -82,32 +82,25 @@
           <p class="hero-meta">Local trades and home services</p>
           <p class="hero-meta">$496 today ($297 setup + first month), then $199/month</p>
         </div>
-        <figure class="phone">
-          <div class="hero-camera" id="hero-camera">
+        <figure class="phone hero-phone">
+          <div class="phone-shift">
             <div class="phone-frame">
-              <span class="phone-side" aria-hidden="true"></span>
-              <div class="screen" id="phone-screen">
-                <div class="layer layer-missed">
-                  <p class="beat-big">Missed call</p>
-                  <p class="beat-label">One text is on its way</p>
-                </div>
-                <div class="layer layer-text">
-                  <p class="beat-label">One text</p>
-                  <p class="sms">Sorry we missed your call. This is Revis Pro. Reply here with what you need, or reply CALL and we'll call you right back. Reply STOP to opt out.</p>
-                </div>
-                <div class="layer layer-call">
-                  <p class="beat-big">CALL</p>
-                  <p class="beat-label">The only reply that starts a callback</p>
-                </div>
-                <div class="layer layer-booked">
-                  <div class="wave-block">
-                    <div class="wave" aria-hidden="true">
-                      <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+              <div class="island" aria-hidden="true"></div>
+              <div class="screen" id="phone-screen" data-beat="missed">
+                <div class="status" aria-hidden="true"><span>4:12</span><span class="sig"><i></i><i></i><i></i></span></div>
+                <p class="screen-label">Sample · not a client</p>
+                <div class="stage-stack">
+                  <div class="stage stage-thread">
+                    <p class="missed-flag">Missed call</p>
+                    <p class="send-label"><span class="sent">Text sent</span></p>
+                    <div class="bubble out msg-text">
+                      <p>Sorry we missed your call. This is Revis Pro. Reply here with what you need, or reply CALL and we'll call you right back. Reply STOP to opt out.</p>
                     </div>
-                  </div>
-                  <div class="booked-card">
-                    <p class="beat-big">Booked</p>
-                    <p class="beat-label">The callback helps book a time.</p>
+                    <div class="bubble in msg-reply">
+                      <p>CALL</p>
+                      <span>Sample reply</span>
+                    </div>
+                    <p class="calling-flag">Calling back</p>
                   </div>
                 </div>
               </div>

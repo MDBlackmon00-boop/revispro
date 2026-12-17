@@ -21,13 +21,48 @@
     };
   }
 
+  var screen = document.getElementById("phone-screen");
+  if (screen && screen.querySelector(".stage-thread")) {
+    var phoneBeats = ["missed", "sent", "reply", "calling"];
+    var phoneHold = { missed: 1400, sent: 1700, reply: 1500, calling: 2200 };
+    var phoneMap = { missed: "missed", text: "sent", sent: "sent", call: "reply", reply: "reply", booked: "calling", calling: "calling" };
+    var phoneTimer = 0;
+    var phoneOn = false;
+    function phoneGo(i) {
+      if (!phoneOn) return;
+      var name = phoneBeats[i % phoneBeats.length];
+      screen.dataset.beat = name;
+      phoneTimer = window.setTimeout(function () { phoneGo(i + 1); }, phoneHold[name]);
+    }
+    if (beat && phoneMap[beat]) {
+      screen.dataset.beat = phoneMap[beat];
+    } else {
+      var heroEl = document.querySelector(".hero");
+      function phonePlay(on) {
+        if (on && !phoneOn) { phoneOn = true; phoneGo(0); }
+        if (!on && phoneOn) { phoneOn = false; window.clearTimeout(phoneTimer); }
+      }
+      if (heroEl && "IntersectionObserver" in window) {
+        var phoneWatch = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) { phonePlay(entry.isIntersecting); });
+        }, { threshold: 0.25 });
+        phoneWatch.observe(heroEl);
+      } else {
+        phonePlay(true);
+      }
+    }
+  }
+
   var rand = mulberry32(20261217);
-  var bars = document.querySelectorAll(".wave span");
+  var bars = document.querySelectorAll(".hero .wave span");
   var heights = [];
   Array.prototype.forEach.call(bars, function () {
     heights.push(0.26 + rand() * 0.74);
   });
 
+  if (!document.querySelector(".layer-missed")) {
+    /* Hero phone now uses the status-line beat cycle above. */
+  } else {
   var path = document.getElementById("hero-signal-path");
   var pathLen = path ? path.getTotalLength() : 0;
   if (path && pathLen) {
@@ -124,6 +159,7 @@
     } else {
       tl.play();
     }
+  }
   }
 
   if (window.ScrollTrigger) {
