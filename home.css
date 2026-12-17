@@ -276,39 +276,32 @@ html.look-grain .prose { color: var(--paper); }
 .prose a { color: var(--link); text-underline-offset: 3px; }
 html.look-grain .prose a { color: var(--kicker); }
 
-.flow-layout {
-  display: grid;
-  grid-template-columns: 28px minmax(0, 1fr);
-  gap: 18px;
-  margin-top: 36px;
+.flow-layout { margin-top: 28px; }
+.steps-a .flow-list {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 28px;
+  border-left: 2px solid var(--signal);
 }
-.rail {
+.steps-a .flow-step {
   position: relative;
-  width: 2px;
-  justify-self: center;
-  background: rgba(62, 83, 70, 0.35);
+  padding: 10px 0 18px;
+  min-height: 0;
 }
-html.look-grain .rail { background: rgba(244, 247, 241, 0.28); }
-.rail-fill {
+.steps-a .step-dot,
+.steps-c .step-dot {
   position: absolute;
-  inset: 0;
-  background: var(--signal);
-  transform-origin: top center;
-}
-html.motion .rail-fill { transform: scaleY(0.06); }
-.rail-node {
-  position: absolute;
-  left: 1px;
-  top: 0;
-  width: 14px;
-  height: 14px;
-  margin-left: -6px;
+  left: -37px;
+  top: 18px;
+  width: 16px;
+  height: 16px;
   border-radius: 50%;
-  background: var(--signal);
+  background: var(--button);
   box-shadow: 0 0 0 4px var(--ground);
 }
+html.look-grain .step-dot { background: var(--kicker); box-shadow: 0 0 0 4px var(--field); }
 .flow-list { list-style: none; margin: 0; padding: 0; }
-.flow-step { padding-block: 28px; }
+.flow-step { padding-block: 10px; }
 .flow-copy { padding-bottom: 4px; min-width: 0; }
 .flow-no {
   margin: 0 0 6px;
@@ -499,9 +492,6 @@ html.look-grain .ticket { box-shadow: 0 24px 50px rgba(0, 0, 0, 0.35); }
     min-height: calc(100svh - 150px);
   }
   .phone-frame { width: 320px; height: 600px; }
-  .flow-layout { grid-template-columns: 72px minmax(0, 1fr); gap: 28px; }
-  .flow-step { min-height: 38vh; display: flex; align-items: center; }
-  .rail { position: sticky; top: 110px; height: 62vh; }
   .price-grid, .example-grid, .close-grid, .split {
     grid-template-columns: minmax(0, 0.9fr) minmax(280px, 1fr);
     align-items: start;
@@ -518,6 +508,173 @@ html.look-grain .ticket { box-shadow: 0 24px 50px rgba(0, 0, 0, 0.35); }
     overflow: hidden;
     clip: rect(0 0 0 0);
   }
+}
+
+/* Look B, Handset row: four phones in a line. */
+.steps-b { position: relative; margin-top: 28px; }
+.card-row {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.hand-card {
+  position: relative;
+  min-width: 0;
+  background: var(--paper);
+  color: var(--field);
+  border: 1px solid #D0DCCB;
+  border-radius: 18px;
+  padding: 14px 14px 16px;
+}
+.hand-card .step-dot {
+  position: absolute;
+  left: 50%;
+  top: -8px;
+  width: 14px;
+  height: 14px;
+  margin-left: -7px;
+  border-radius: 50%;
+  background: var(--button);
+  box-shadow: 0 0 0 4px var(--ground);
+}
+.card-line { display: none; }
+.mini-phone {
+  width: min(100%, 210px);
+  margin: 8px auto 14px;
+  background: var(--field);
+  border-radius: 24px;
+  padding: 8px;
+}
+.mini-screen {
+  min-height: 168px;
+  border-radius: 18px;
+  background: var(--paper);
+  color: var(--field);
+  padding: 14px 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.mini-screen p { margin: 0; }
+.mini-kicker {
+  font-family: var(--font-display);
+  font-weight: 560;
+  font-size: 28px;
+  letter-spacing: -0.03em;
+  line-height: 0.95;
+}
+.mini-call {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 560;
+  font-size: 42px;
+  line-height: 0.9;
+  color: var(--link);
+}
+.mini-sms {
+  font-family: var(--font-display);
+  font-size: 13px;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+}
+.mini-back {
+  background: var(--field);
+  color: var(--paper);
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: inset 0 3px 0 var(--button);
+}
+.mini-back strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 560;
+}
+.mini-back span { display: block; margin-top: 4px; color: var(--kicker); font-size: 13px; }
+.hand-card .flow-big { font-size: clamp(26px, 2vw, 32px); max-width: none; }
+.hand-card .flow-quote { font-size: 15px; }
+
+/* Look C, Dispatch split: one phone plays the four beats. */
+.steps-c { margin-top: 28px; }
+.split-steps { display: grid; gap: 28px; align-items: start; }
+.steps-c .flow-list {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 28px;
+  border-left: 2px solid var(--signal);
+}
+.steps-c .flow-step { position: relative; padding: 8px 0 16px 8px; }
+.steps-c .flow-big { font-size: clamp(28px, 3vw, 40px); }
+.seq-stage { display: flex; justify-content: center; }
+.seq-phone {
+  width: min(100%, 280px);
+  height: 520px;
+  background: var(--field);
+  border-radius: 36px;
+  padding: 12px;
+  box-shadow: 0 24px 60px rgba(26, 42, 34, 0.18);
+}
+.seq-screen {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 26px;
+  background: var(--paper);
+  color: var(--field);
+}
+.seq-layer {
+  position: absolute;
+  inset: 0;
+  display: none;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 22px 18px 26px;
+}
+.seq-phone[data-beat="missed"] .seq-missed,
+.seq-phone[data-beat="text"] .seq-text,
+.seq-phone[data-beat="choice"] .seq-choice,
+.seq-phone[data-beat="call"] .seq-call,
+.seq-phone[data-beat="back"] .seq-back { display: flex; }
+.seq-choice .mini-kicker { font-size: 28px; }
+.seq-missed .mini-kicker,
+.seq-call .mini-call { font-size: 48px; }
+.seq-text .mini-sms { font-size: 18px; line-height: 1.35; }
+.seq-back .booked-card { position: relative; left: auto; right: auto; bottom: auto; }
+.steps-c .flow-step.is-on { box-shadow: inset 3px 0 0 var(--button); }
+.look-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin: 16px 0 0;
+}
+.look-switch a { color: var(--link); text-underline-offset: 3px; }
+.look-switch a[aria-current="page"] { color: var(--field); font-weight: 700; }
+.look-name {
+  margin: 8px 0 0;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--link);
+}
+
+@media (min-width: 960px) {
+  .card-row { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .card-line {
+    display: block;
+    position: absolute;
+    left: 6%;
+    right: 6%;
+    top: 96px;
+    height: 2px;
+    background: var(--signal);
+    z-index: 0;
+  }
+  .hand-card { z-index: 1; }
+  .split-steps { grid-template-columns: minmax(0, 1fr) 300px; }
+  .seq-stage { position: sticky; top: 88px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

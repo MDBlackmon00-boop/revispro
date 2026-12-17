@@ -121,13 +121,10 @@
     <section class="band" id="how">
       <div class="in">
         <h2>The call comes back.</h2>
-        <div class="flow-layout">
-          <div class="rail" aria-hidden="true">
-            <div class="rail-fill"></div>
-            <div class="rail-node"></div>
-          </div>
+        <div class="flow-layout steps-a">
           <ol class="flow-list">
             <li class="flow-step">
+              <span class="step-dot" aria-hidden="true"></span>
               <div class="flow-copy">
                 <p class="flow-no">1.</p>
                 <h3 class="flow-big">A call is missed</h3>
@@ -135,6 +132,7 @@
               </div>
             </li>
             <li class="flow-step">
+              <span class="step-dot" aria-hidden="true"></span>
               <div class="flow-copy">
                 <p class="flow-no">2.</p>
                 <h3 class="flow-big">One text goes out</h3>
@@ -143,13 +141,15 @@
               </div>
             </li>
             <li class="flow-step">
+              <span class="step-dot" aria-hidden="true"></span>
               <div class="flow-copy">
                 <p class="flow-no">3.</p>
-                <h3 class="flow-big">The caller replies CALL</h3>
-                <p class="flow-label">Only a CALL reply triggers the callback. Any other text reply gets a text response. No reply means nothing further.</p>
+                <h3 class="flow-big">Two ways to call back</h3>
+                <p class="flow-label">The client can call the person back from their own phone after the alert. Or the caller replies CALL. Only a CALL reply triggers the automated callback. No reply means nothing further.</p>
               </div>
             </li>
             <li class="flow-step">
+              <span class="step-dot" aria-hidden="true"></span>
               <div class="flow-copy">
                 <p class="flow-no">4.</p>
                 <h3 class="flow-big">The assistant calls back</h3>
@@ -158,7 +158,6 @@
             </li>
           </ol>
         </div>
-        <p class="prose review-note">After the job, one review request. You or your tech triggers it. Same honest request for every customer. Nothing offered in return. Only people who agreed to be texted about the service. Once per customer per 180 days, between 9am and 7pm in your local time.</p>
       </div>
     </section>
 
@@ -172,7 +171,6 @@
         </blockquote>
         <ul class="rule-list">
           <li><strong>Once a day</strong><span>At most one text per 24 hours to that number.</span></li>
-          <li><strong>The review text</strong><span>You or your tech triggers it. Same honest request for every customer. Nothing offered in return. Only people who agreed to be texted about the service. Once per customer per 180 days, between 9am and 7pm in your local time.</span></li>
         </ul>
       </div>
     </section>
@@ -181,7 +179,7 @@
       <div class="in split">
         <h2>Only after they reply CALL.</h2>
         <div class="prose">
-          <p>A missed call sends one text. It does not start a callback. The automated call happens only if the caller replies CALL. Reply STOP to opt out of texts at any time.</p>
+          <p>A missed call sends one text. It does not start the automated callback. The client can call the person back from their own phone after the alert. The automated call happens only if the caller replies CALL. Reply STOP to opt out of texts at any time.</p>
           <p>Read the <a href="sms-opt-in.html">SMS opt-in</a> and the <a href="sms-terms.html">SMS Terms</a>.</p>
         </div>
       </div>
@@ -191,7 +189,7 @@
       <div class="in price-grid">
         <div>
           <h2>One price.</h2>
-          <p class="prose">Missed call, one text, a CALL reply, and one automated callback. Then one review request after the job. Month-to-month. There is no free trial.</p>
+          <p class="prose">Missed call, one text, then either the client calls back from their own phone after the alert, or a CALL reply brings one automated callback. Month-to-month. There is no free trial.</p>
           <p class="prose">Read <a href="billing.html">billing</a>, <a href="terms.html">terms</a>, and <a href="sms-terms.html">SMS terms</a>.</p>
         </div>
         <article class="ticket">
@@ -200,9 +198,8 @@
           <ul>
             <li>1. A missed call</li>
             <li>2. One text: reply CALL and we'll call you right back</li>
-            <li>3. Only a CALL reply triggers the callback</li>
-            <li>4. One automated callback, within about 5 minutes, 8 AM to 8 PM. It identifies itself and helps book a time</li>
-            <li>One review request after the job</li>
+            <li>3. The client calls them back from their own phone after the alert</li>
+            <li>4. Or the caller replies CALL. Only that reply triggers the automated callback, within about 5 minutes, 8 AM to 8 PM. It identifies itself and helps book a time</li>
           </ul>
           <a class="btn btn-primary" href="https://whop.com/checkout/plan_KRGWlGrntpjrY" target="_blank" rel="noopener">Get set up<span class="sr"> (opens in a new tab)</span></a>
           <p class="fine">$496 today ($199 setup + first month), then $297/month. The $199 setup fee is refundable until we start setup work. After setup begins, it is non-refundable. Cancel with 30 days’ notice, subject to the signed agreement. Details are on the <a href="billing.html">billing page</a>.</p>
@@ -242,16 +239,12 @@
             <p>One automated AI-voice assistant calls back once, within about five minutes, between 8 AM and 8 PM. It identifies itself as automated and helps book a time. Only the reply CALL starts that call.</p>
           </details>
           <details>
-            <summary>What if they reply with something else?</summary>
-            <p>A text reply gets a text response.</p>
+            <summary>Can the client call them back?</summary>
+            <p>Yes. After the alert, the client calls the person back from their own phone. That does not require a CALL reply.</p>
           </details>
           <details>
             <summary>What if they do not reply?</summary>
-            <p>Nothing further. No follow-up text.</p>
-          </details>
-          <details>
-            <summary>What is the review request?</summary>
-            <p>You or your tech triggers it. Same honest request for every customer. Nothing offered in return. Only people who agreed to be texted about the service. Once per customer per 180 days, between 9am and 7pm in your local time.</p>
+            <p>Nothing further. No follow-up text. The client can still call them back from their own phone.</p>
           </details>
           <details>
             <summary>What does it cost?</summary>
@@ -294,7 +287,7 @@
       <div class="foot-in">
         <div>
           <a class="brand" href="#top" aria-label="Revis Pro"><img src="logo-mark.svg" alt="" width="32" height="32"><span>Revis Pro</span></a>
-          <p>One text when a call is missed. Reply CALL for one automated callback. One review request after the job.</p>
+          <p>One text when a call is missed. The client can call back from their own phone, or the caller replies CALL for one automated callback.</p>
         </div>
         <nav aria-label="Footer">
           <a href="#how">How it works</a>

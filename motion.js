@@ -128,40 +128,67 @@
 
   if (window.ScrollTrigger) {
     gsap.registerPlugin(window.ScrollTrigger);
-    var steps = gsap.utils.toArray(".flow-step");
-    steps.forEach(function (step) {
+    var steps = gsap.utils.toArray(".steps-a .flow-step");
+    steps.forEach(function (step, i) {
       var big = step.querySelector(".flow-big");
       var label = step.querySelector(".flow-label");
-      gsap.set([big, label], { y: 36 });
+      var dot = step.querySelector(".step-dot");
+      gsap.set([big, label], { y: 18 });
+      gsap.set(dot, { scale: 0.6 });
       gsap.timeline({
         scrollTrigger: {
           trigger: step,
-          start: "top 82%",
+          start: "top 88%",
           toggleActions: "play none none reverse"
         }
       })
-        .to(big, { y: 0, duration: 0.9, ease: "expo.out" })
-        .to(label, { y: 0, duration: 0.75, ease: "power2.out" }, 0.14);
-    });
-
-    var fill = document.querySelector(".rail-fill");
-    var node = document.querySelector(".rail-node");
-    var rail = document.querySelector(".rail");
-    if (node) gsap.set(node, { xPercent: -50, y: 0 });
-    window.ScrollTrigger.create({
-      trigger: "#how",
-      start: "top 72%",
-      end: "bottom 70%",
-      onUpdate: function (self) {
-        var p = gsap.parseEase("power2.out")(self.progress);
-        var drawn = Math.max(0.06, p);
-        if (fill) gsap.set(fill, { scaleY: drawn });
-        if (node && rail) gsap.set(node, { xPercent: -50, y: drawn * Math.max(0, rail.offsetHeight - 14) });
-      }
+        .to(dot, { scale: 1, duration: 0.45, ease: "expo.out" }, i * 0.02)
+        .to(big, { y: 0, duration: 0.7, ease: "expo.out" }, 0.04)
+        .to(label, { y: 0, duration: 0.6, ease: "power2.out" }, 0.12);
     });
 
     if (document.fonts && document.fonts.ready) {
       document.fonts.ready.then(function () { window.ScrollTrigger.refresh(); });
     }
+  }
+
+  var cards = gsap.utils.toArray(".steps-b .hand-card");
+  if (cards.length && window.ScrollTrigger) {
+    gsap.set(cards, { y: 24 });
+    gsap.to(cards, {
+      y: 0,
+      duration: 0.85,
+      ease: "expo.out",
+      stagger: 0.12,
+      scrollTrigger: { trigger: ".steps-b", start: "top 82%" }
+    });
+    var cardLine = document.querySelector(".steps-b .card-line");
+    if (cardLine) {
+      gsap.fromTo(cardLine, { scaleX: 0 }, {
+        scaleX: 1,
+        duration: 1.05,
+        ease: "power2.out",
+        transformOrigin: "left center",
+        scrollTrigger: { trigger: ".steps-b", start: "top 82%" }
+      });
+    }
+  }
+
+  var stage = document.querySelector(".steps-c .seq-phone");
+  if (stage) {
+    var beats = ["missed", "text", "choice", "back"];
+    var items = document.querySelectorAll(".steps-c .flow-step");
+    function showBeat(n) {
+      stage.setAttribute("data-beat", beats[n]);
+      Array.prototype.forEach.call(items, function (el, idx) {
+        el.classList.toggle("is-on", idx === n);
+      });
+      gsap.fromTo(stage, { y: 10 }, { y: 0, duration: 0.55, ease: "expo.out" });
+    }
+    var beatTl = gsap.timeline({ repeat: -1 });
+    beats.forEach(function (_, n) {
+      beatTl.call(function () { showBeat(n); }, null, n * 2.4);
+    });
+    beatTl.to({}, { duration: 2.4 }, (beats.length - 1) * 2.4);
   }
 })();
