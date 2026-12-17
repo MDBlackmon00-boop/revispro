@@ -679,13 +679,14 @@ html.look-grain .ticket { box-shadow: 0 24px 50px rgba(0, 0, 0, 0.35); }
 
 /* Hero phone: the original status-line mockup. */
 .hero-phone .phone-frame {
-  width: min(100%, 280px);
+  width: min(100%, 320px);
   aspect-ratio: auto;
   height: auto;
+  min-height: 680px;
   margin-inline: auto;
   padding: 12px 10px 14px;
   background: #102019;
-  border-radius: 36px;
+  border-radius: 40px;
   box-shadow: 10px 10px 0 #E07A3D;
   display: flex;
   flex-direction: column;
@@ -699,11 +700,11 @@ html.look-grain .ticket { box-shadow: 0 24px 50px rgba(0, 0, 0, 0.35); }
 }
 .hero-phone .screen {
   position: relative;
-  flex: 0 0 auto;
+  flex: 1 1 auto;
   min-height: 0;
   background: var(--paper);
-  border-radius: 26px;
-  padding: 10px;
+  border-radius: 28px;
+  padding: 12px;
   overflow: hidden;
   color: var(--field);
   display: flex;
@@ -715,7 +716,7 @@ html.look-grain .ticket { box-shadow: 0 24px 50px rgba(0, 0, 0, 0.35); }
   align-items: center;
   padding: 0 8px 8px;
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: 13px;
   color: var(--field);
 }
 .hero-phone .sig { display: inline-flex; gap: 3px; align-items: flex-end; height: 10px; }
@@ -723,7 +724,7 @@ html.look-grain .ticket { box-shadow: 0 24px 50px rgba(0, 0, 0, 0.35); }
 .hero-phone .sig i:nth-child(1) { height: 4px; }
 .hero-phone .sig i:nth-child(2) { height: 7px; }
 .hero-phone .sig i:nth-child(3) { height: 10px; background: #E07A3D; }
-.hero-phone .stage-stack { flex: 0 0 auto; min-height: 0; }
+.hero-phone .stage-stack { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
 .hero-phone .screen-label,
 .hero-phone .missed-flag,
 .hero-phone .send-label,
@@ -731,23 +732,26 @@ html.look-grain .ticket { box-shadow: 0 24px 50px rgba(0, 0, 0, 0.35); }
   margin: 0;
   text-align: center;
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: #C2410C;
 }
-.hero-phone .screen-label { margin-bottom: 8px; }
+.hero-phone .screen-label { margin-bottom: 4px; flex: 0 0 auto; }
 .hero-phone .stage-thread {
+  flex: 1 1 auto;
+  min-height: 0;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  justify-content: space-between;
+  gap: 16px;
 }
-.hero-phone .send-label { position: relative; height: 14px; }
+.hero-phone .send-label { position: relative; height: 16px; flex: 0 0 auto; }
 .hero-phone .send-label span { position: absolute; left: 0; right: 0; }
-.hero-phone .path-slot { position: relative; min-height: 108px; }
-.hero-phone .path { position: absolute; left: 0; right: 0; display: flex; flex-direction: column; gap: 8px; }
-.hero-phone .bubble { width: fit-content; max-width: 92%; border-radius: 16px; padding: 10px; }
-.hero-phone .bubble p { margin: 0; font-size: 13px; line-height: 1.35; overflow-wrap: anywhere; }
+.hero-phone .path-slot { display: grid; flex: 0 0 auto; }
+.hero-phone .path { grid-area: 1 / 1; display: flex; flex-direction: column; gap: 12px; }
+.hero-phone .bubble { width: fit-content; max-width: 92%; border-radius: 16px; padding: 12px; }
+.hero-phone .bubble p { margin: 0; font-size: 15px; line-height: 1.35; overflow-wrap: anywhere; }
 .hero-phone .bubble.out {
   align-self: flex-start;
   margin-inline: 0;
@@ -768,24 +772,33 @@ html.look-grain .ticket { box-shadow: 0 24px 50px rgba(0, 0, 0, 0.35); }
 .hero-phone .composer {
   display: flex;
   align-items: center;
-  min-height: 36px;
-  margin-top: 12px;
+  flex: 0 0 auto;
+  min-height: 40px;
+  margin-top: 16px;
   padding: 0 14px;
   border: 1px solid #D0DCCB;
-  border-radius: 18px;
+  border-radius: 20px;
   background: #fff;
   color: #3E5346;
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1;
 }
 .hero-phone .bubble.in span {
   display: block;
   margin-top: 8px;
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 11px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: #C2410C;
+}
+.hero .hero-phone figcaption {
+  z-index: 5;
+  width: min(100%, 320px);
+  margin-top: 28px;
+  padding: 12px;
+  background: #1A2A22;
+  color: #F4F7F1;
 }
 .hero-phone .missed-flag,
 .hero-phone .sent,
