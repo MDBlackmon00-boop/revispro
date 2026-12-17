@@ -680,7 +680,7 @@ html.look-grain .ticket { box-shadow: 0 24px 50px rgba(0, 0, 0, 0.35); }
 /* Hero phone: the original status-line mockup. */
 .hero-phone .phone-frame {
   width: min(100%, 280px);
-  aspect-ratio: 9 / 19.5;
+  aspect-ratio: auto;
   height: auto;
   margin-inline: auto;
   padding: 12px 10px 14px;
@@ -699,7 +699,7 @@ html.look-grain .ticket { box-shadow: 0 24px 50px rgba(0, 0, 0, 0.35); }
 }
 .hero-phone .screen {
   position: relative;
-  flex: 1;
+  flex: 0 0 auto;
   min-height: 0;
   background: var(--paper);
   border-radius: 26px;
@@ -723,7 +723,7 @@ html.look-grain .ticket { box-shadow: 0 24px 50px rgba(0, 0, 0, 0.35); }
 .hero-phone .sig i:nth-child(1) { height: 4px; }
 .hero-phone .sig i:nth-child(2) { height: 7px; }
 .hero-phone .sig i:nth-child(3) { height: 10px; background: #E07A3D; }
-.hero-phone .stage-stack { flex: 1; min-height: 0; overflow: hidden; }
+.hero-phone .stage-stack { flex: 0 0 auto; min-height: 0; }
 .hero-phone .screen-label,
 .hero-phone .missed-flag,
 .hero-phone .send-label,
@@ -746,20 +746,37 @@ html.look-grain .ticket { box-shadow: 0 24px 50px rgba(0, 0, 0, 0.35); }
 .hero-phone .send-label span { position: absolute; left: 0; right: 0; }
 .hero-phone .path-slot { position: relative; min-height: 108px; }
 .hero-phone .path { position: absolute; left: 0; right: 0; display: flex; flex-direction: column; gap: 8px; }
-.hero-phone .bubble { max-width: 100%; border-radius: 16px; padding: 10px; }
+.hero-phone .bubble { width: fit-content; max-width: 92%; border-radius: 16px; padding: 10px; }
 .hero-phone .bubble p { margin: 0; font-size: 13px; line-height: 1.35; overflow-wrap: anywhere; }
 .hero-phone .bubble.out {
-  align-self: flex-end;
+  align-self: flex-start;
+  margin-inline: 0;
   background: #E07A3D;
   color: #1A2A22;
-  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
 }
 .hero-phone .bubble.in {
-  align-self: flex-start;
+  align-self: flex-end;
+  max-width: 78%;
+  margin-left: auto;
+  margin-right: 0;
   background: var(--paper);
   color: #1A2A22;
   border: 1px solid #D0DCCB;
-  border-bottom-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+.hero-phone .composer {
+  display: flex;
+  align-items: center;
+  min-height: 36px;
+  margin-top: 12px;
+  padding: 0 14px;
+  border: 1px solid #D0DCCB;
+  border-radius: 18px;
+  background: #fff;
+  color: #3E5346;
+  font-size: 13px;
+  line-height: 1;
 }
 .hero-phone .bubble.in span {
   display: block;
