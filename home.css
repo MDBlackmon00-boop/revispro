@@ -145,6 +145,12 @@
 .hero-meta + .hero-meta { margin-top: var(--space-2); }
 
 .phone { margin: 0; min-width: 0; }
+.phone-shift {
+  /* The 10px downward ticket shadow sits in this padding, so it stays inside the phone box. */
+  padding-bottom: 10px;
+  /* The scroll script translates this box. That motion is not in the layout, and it pulls the shadow over the caption. */
+  transform: none !important;
+}
 .phone-frame {
   width: min(100%, 340px);
   margin-inline: auto;
@@ -292,7 +298,7 @@
 }
 .phone figcaption {
   width: min(100%, 340px);
-  margin: var(--space-4) auto 0;
+  margin: var(--space-6) auto 0;
   color: var(--paper);
   font-size: var(--text-sm);
 }
